@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mohan Washington</title>
+<meta name="description" content="Mohan Washington, Founder & CEO of Synapse Brand.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#080B12">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<script>(function(){var t=localStorage.getItem('theme');document.documentElement.dataset.theme=t==='light'?'light':'dark';})();</script>
+<style>
+:root{--bg:#080B12;--bg2:#111827;--ink:#F4F6FB;--mut:#94A3B8;--line:#222C3F;--blue:#2563EB;--pur:#7C3AED;--card:#111827;color-scheme:dark}
+:root[data-theme=light]{--bg:#fff;--bg2:#F3F5F9;--ink:#080B12;--mut:#3F4C63;--line:#DDE3EE;--card:#fff;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Inter,system-ui,sans-serif}
+a{color:inherit}
+.w{max-width:860px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:12px;min-height:60px}
+.logo{font:700 18px 'Space Grotesk';text-decoration:none;margin-right:auto}
+button,.btn{font:500 14px Inter;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 14px;cursor:pointer;text-decoration:none}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.15}
+.block{margin:22px 0}
+.block img,.block video,.gallery img{width:100%;border-radius:16px;display:block}
+.video-embed{width:100%;aspect-ratio:16/9;border:0;border-radius:16px;background:#000}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+.btn.p{background:linear-gradient(135deg,var(--blue),var(--pur));border:0;color:#fff}
+footer{padding:36px 0;color:var(--mut);border-top:1px solid var(--line);margin-top:40px}
+</style>
+</head>
+<body>
+<header><div class="w nav">
+<a class="logo" href="/">Mohan Washington</a>
+<button id="theme" type="button" aria-label="Switch theme">☀</button>
+</div></header>
+<main class="w" id="page"></main>
+<footer><div class="w" id="foot"></div></footer>
+<script src="/site.js"></script>
+<script src="/page.js"></script>
+</body>
+</html>
