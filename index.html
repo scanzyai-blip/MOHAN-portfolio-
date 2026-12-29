@@ -6,7 +6,8 @@
 <meta name="description" content="Mohan Washington, Founder & CEO of Synapse Brand. Building intelligent solutions for real-world problems.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#080B12">
-<meta name="color-scheme" content="dark">
+<meta name="color-scheme" content="dark light">
+<script>(function(){var t=localStorage.getItem('theme');document.documentElement.dataset.theme=t==='light'?'light':'dark';})();</script>
 <link rel="canonical" href="https://mohan-portfolio-neon.vercel.app/">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/assets/favicon.png" type="image/png">
@@ -25,6 +26,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
 <style>
 :root{--bg:#080B12;--bg2:#111827;--ink:#F4F6FB;--mut:#94A3B8;--line:#222C3F;--blue:#2563EB;--pur:#7C3AED;--card:#111827;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+:root[data-theme=light]{--bg:#fff;--bg2:#F3F5F9;--ink:#080B12;--mut:#3F4C63;--line:#DDE3EE;--card:#fff;color-scheme:light}
+:root[data-theme=light] .tag{color:#5B21B6}:root[data-theme=light] .tag.ok{color:#166534}:root[data-theme=light] .tag.pl{color:#1D4ED8}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Inter,system-ui,sans-serif}
 h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.1;margin:0}
@@ -51,6 +54,7 @@ h1{font-size:clamp(38px,7vw,70px);letter-spacing:-.03em}h2{font-size:clamp(28px,
 .photo-links a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .photo-links svg{width:22px;height:22px;display:block}
 @media(max-width:800px){.photo{max-width:420px;width:100%;margin-inline:auto}.photo-links{bottom:12px}}
+.media-slot{display:grid;gap:12px;margin-top:18px}.media-slot img,.media-slot video,.gallery img{width:100%;border-radius:16px;display:block}.media-slot iframe,.video-embed{width:100%;aspect-ratio:16/9;border:0;border-radius:16px;background:#000}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
 .claim{font:500 clamp(22px,3.5vw,32px)/1.25 'Space Grotesk';max-width:22ch}
 .bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}.c{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
 .s2{grid-column:span 2}.s3{grid-column:span 3}.s4{grid-column:span 4}.s6{grid-column:span 6}
@@ -89,6 +93,7 @@ nav.links a:hover::after,nav.links a.on::after{transform:scaleX(1)}nav.links a.o
 <nav class="links" id="links" aria-label="Main">
 <a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#expertise">Expertise</a><a href="#journey">Founder Journey</a><a href="#vision">Vision</a><a href="#investors">Investors</a><a href="#contact">Contact</a>
 </nav>
+<button id="theme" type="button" aria-label="Switch to light mode">☀</button>
 <a class="btn p hide-m" href="#contact">Let's Connect</a>
 <button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
 </div></header>
@@ -103,6 +108,7 @@ nav.links a:hover::after,nav.links a.on::after{transform:scaleX(1)}nav.links a.o
 </div>
 <div class="photo"><picture><source srcset="assets/mohan-washington.webp" type="image/webp"><img src="assets/mohan-washington.jpg" alt="Mohan Washington, founder of Synapse Brand" width="768" height="1252" decoding="async"></picture><div class="photo-links"><a href="mailto:mohanwashington@gmail.com" aria-label="Email Mohan Washington"><svg viewBox="52 42 88 66" aria-hidden="true" focusable="false"><path fill="#4285F4" d="M58 108h14V74L52 59v43c0 3.32 2.69 6 6 6"/><path fill="#34A853" d="M120 108h14c3.32 0 6-2.69 6-6V59l-20 15"/><path fill="#FBBC04" d="M120 48v26l20-15v-8c0-7.42-8.47-11.65-14.4-7.2"/><path fill="#EA4335" d="M72 74V48l24 18 24-18v26L96 92"/><path fill="#C5221F" d="M52 51v8l20 15V48l-5.6-4.2c-5.94-4.45-14.4-.22-14.4 7.2"/></svg></a><a href="https://www.linkedin.com/in/mohan-washington-b69a87407" target="_blank" rel="noopener" aria-label="Mohan Washington on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="4" fill="#0A66C2"/><path fill="#fff" d="M7.12 9.28H4.74V19h2.38V9.28zM5.93 8.18a1.38 1.38 0 1 0 0-2.76 1.38 1.38 0 0 0 0 2.76zM19.26 19h-2.37v-4.72c0-1.13-.02-2.58-1.57-2.58-1.57 0-1.81 1.23-1.81 2.5V19H11.1V9.28h2.28v1.33h.03c.32-.6 1.1-1.24 2.26-1.24 2.42 0 2.87 1.59 2.87 3.66V19z"/></svg></a></div></div>
 </div>
+<div class="w media-slot" data-media="hero"></div>
 
 <section class="alt"><div class="w"><p class="claim">Africa is my starting point. The world is my market.</p>
 <div class="bento" style="margin-top:28px">
@@ -110,7 +116,7 @@ nav.links a:hover::after,nav.links a.on::after{transform:scaleX(1)}nav.links a.o
 <div class="c s2"><div class="num">6</div><div class="mut">Potential Solutions</div></div>
 <div class="c s2"><div class="num">1</div><div class="mut">Global Vision</div></div>
 <div class="c s6"><h3>Alignment with Y Combinator's startup ideas</h3><p class="mut">I believe six of my developed concepts align with thirteen startup opportunities highlighted by Y Combinator — approximately 46% alignment. This is my own assessment.</p><p class="note">Y Combinator has not endorsed, verified, accepted or funded any of these projects.</p></div>
-</div></div></section>
+</div><div class="w media-slot" data-media="stats"></div></div></section>
 
 <section id="about"><div class="w bento">
 <div class="s4"><h2>About</h2>
@@ -118,7 +124,7 @@ nav.links a:hover::after,nav.links a.on::after{transform:scaleX(1)}nav.links a.o
 <p class="lead">My ambition is to build a globally competitive African technology company.</p>
 </div>
 <div class="c s2 flag"><h3>How I work</h3><p class="mut">Find the gap. Define the problem. Prototype fast with AI tools. Validate with real people.</p></div>
-</div></section>
+</div><div class="w media-slot" data-media="about"></div></section>
 
 <section id="projects" class="alt"><div class="w">
 <h2>Projects</h2>
@@ -129,7 +135,7 @@ nav.links a:hover::after,nav.links a.on::after{transform:scaleX(1)}nav.links a.o
 <p><span class="tag pl">Planned</span> <span class="mut">AI product recognition · Visual product search · Price comparison · Nearby stores · Multilingual support · Global marketplace integrations · Affiliate commerce · Intelligent product explanations</span></p>
 <p class="note">Planned features and integrations are not currently operational.</p></div>
 <div class="c s2"><h3>More Innovations in Development</h3><p class="mut">Additional projects are in development and kept confidential for now. Details are shared with serious partners on request.</p></div>
-</div></div></section>
+</div><div class="w media-slot" data-media="projects"></div></div></section>
 
 <section id="expertise"><div class="w">
 <h2>Expertise</h2>
@@ -137,7 +143,7 @@ nav.links a:hover::after,nav.links a.on::after{transform:scaleX(1)}nav.links a.o
 <div class="c s6"><span class="tag">AI Product Strategy</span><span class="tag">Product Ideation</span><span class="tag">Market Opportunity Analysis</span><span class="tag">Startup Strategy</span><span class="tag">AI-assisted Product Development</span><span class="tag">Prompt Engineering</span><span class="tag">UX/UI Product Design</span><span class="tag">Rapid Prototyping</span><span class="tag">Business Model Development</span><span class="tag">Digital Commerce</span><span class="tag">Technology Innovation</span><span class="tag">Entrepreneurial Leadership</span></div>
 <div class="c s6"><h3>Tools and platforms I use</h3><p class="mut">ChatGPT · Claude · Gemini · Lovable · Replit · Base44 · Floot · Canva · Notion</p></div>
 <div class="c s6"><h3>Founder & CEO — Synapse Brand</h3><p class="mut">Product vision and strategy, identifying market opportunities, building AI-assisted prototypes, coordinating development partnerships, preparing investor communications, developing business models.</p><p class="mut">Development partner: DigiBoffins Technologies, an external technical development partner (not a co-founder or internal team).</p></div>
-</div></div></section>
+</div><div class="w media-slot" data-media="expertise"></div></div></section>
 
 <section id="journey" class="alt"><div class="w">
 <h2>Founder Journey</h2>
@@ -149,14 +155,14 @@ nav.links a:hover::after,nav.links a.on::after{transform:scaleX(1)}nav.links a.o
 <li><span class="tag pl">Planned</span><b>Exploring strategic development partnerships</b></li>
 <li><span class="tag pl">Planned</span><b>Investor preparation and fundraising</b></li>
 <li><span class="tag pl">Planned</span><b>Future product development and global expansion</b></li>
-</ul></div></section>
+</ul><div class="media-slot" data-media="journey"></div></div></section>
 
 <section id="vision"><div class="w bento">
 <div class="s6"><h2>Vision & Mission</h2></div>
 <div class="c s3"><h3>Vision</h3><p class="mut">To build a globally significant technology ecosystem that creates intelligent solutions for everyday challenges and expands access to economic opportunities.</p></div>
 <div class="c s3"><h3>Mission</h3><p class="mut">To transform artificial intelligence into practical, accessible products that empower individuals, workers, and businesses.</p></div>
 <p class="note s6">These are aspirations, not guaranteed outcomes. Synapse Brand is an emerging venture and is not presented as a legally incorporated company.</p>
-</div></section>
+</div><div class="w media-slot" data-media="vision"></div></section>
 
 <section id="investors" class="alt"><div class="w">
 <h2>The Opportunity Is Already Here. The Question Is Who Will Build It?</h2>
@@ -167,7 +173,7 @@ nav.links a:hover::after,nav.links a.on::after{transform:scaleX(1)}nav.links a.o
 <p class="note s6">Proposed fundraising targets only. Not secured investments or company valuations. Pitch materials are shared only after an approved request.</p>
 <div class="c s6"><h3>Proposed use of capital</h3><p class="mut">Product development · AI infrastructure and APIs · Market validation · Testing · User acquisition · Operations · Commercial partnerships · Sustainable growth</p>
 <div class="row"><a class="btn p" href="#contact">Request Pitch Deck</a><a class="btn" href="#contact">Discuss Investment</a><a class="btn" href="#contact">Request a Founder Meeting</a></div></div>
-</div></div></section>
+</div><div class="w media-slot" data-media="investors"></div></div></section>
 
 <section id="contact"><div class="w bento">
 <div class="s3"><h2>Let's Build Something Meaningful.</h2>
@@ -182,7 +188,7 @@ nav.links a:hover::after,nav.links a.on::after{transform:scaleX(1)}nav.links a.o
 <button class="btn p" type="submit">Send message</button>
 <div id="ok" role="status">Your email app is opening with your message. If nothing opens, write to mohanwashington@gmail.com.</div>
 </form></div>
-</div></section>
+</div><div class="w media-slot" data-media="contact"></div></section>
 </main>
 <footer><div class="w">© 2026 Mohan Washington. All rights reserved. Synapse Brand is an emerging venture.</div></footer>
 
@@ -197,8 +203,11 @@ set('ee',/^\S+@\S+\.\S+$/.test($('e').value)?'':'Enter a valid email address.');
 set('em',$('m').value.trim().length<10?'Write at least 10 characters.':'');
 if(!ok)return;
 const b=encodeURIComponent(`${$('m').value}\n\n— ${$('n').value} (${$('e').value})`);
-location.href=`mailto:mohanwashington@gmail.com?subject=${encodeURIComponent($('t').value)}&body=${b}`;$('ok').style.display='block'};
+const email=(window.MW_CONTENT&&MW_CONTENT.contact&&MW_CONTENT.contact.email)||'mohanwashington@gmail.com';
+location.href=`mailto:${email}?subject=${encodeURIComponent($('t').value)}&body=${b}`;$('ok').style.display='block'};
 </script>
+<script src="/site.js"></script>
+<script>MWTheme.init();MWSite.load();</script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script>

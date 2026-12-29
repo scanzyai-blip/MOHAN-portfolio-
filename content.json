@@ -1,0 +1,218 @@
+{
+  "seo": {
+    "title": "Mohan Washington \u2014 Founder & CEO, Synapse Brand",
+    "description": "Mohan Washington, Founder & CEO of Synapse Brand. Building intelligent solutions for real-world problems.",
+    "ogImage": "https://mohan-portfolio-neon.vercel.app/assets/og.jpg"
+  },
+  "brand": "Mohan Washington",
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "expertise": "Expertise",
+    "journey": "Founder Journey",
+    "vision": "Vision",
+    "investors": "Investors",
+    "contact": "Contact",
+    "connect": "Let's Connect"
+  },
+  "hero": {
+    "eyebrow": "Founder & CEO of Synapse Brand | AI Innovator | Product Strategist | Technology Entrepreneur",
+    "title": "Building the Technology of Tomorrow.",
+    "intro": "I'm Mohan Washington, Founder & CEO of Synapse Brand, developing intelligent technology solutions designed to solve real-world problems and compete in global markets.",
+    "primaryCta": "Explore My Work",
+    "secondaryCta": "Let's Connect",
+    "tertiaryCta": "Investment Opportunities"
+  },
+  "photo": {
+    "jpg": "assets/mohan-washington.jpg",
+    "webp": "assets/mohan-washington.webp",
+    "alt": "Mohan Washington, founder of Synapse Brand"
+  },
+  "claim": "Africa is my starting point. The world is my market.",
+  "stats": [
+    {
+      "value": "5",
+      "label": "Years of Preparation"
+    },
+    {
+      "value": "6",
+      "label": "Potential Solutions"
+    },
+    {
+      "value": "1",
+      "label": "Global Vision"
+    }
+  ],
+  "yc": {
+    "title": "Alignment with Y Combinator's startup ideas",
+    "body": "I believe six of my developed concepts align with thirteen startup opportunities highlighted by Y Combinator \u2014 approximately 46% alignment. This is my own assessment.",
+    "note": "Y Combinator has not endorsed, verified, accepted or funded any of these projects."
+  },
+  "about": {
+    "title": "About",
+    "paragraphs": [
+      "I build products by starting with everyday problems and asking where technology can make life easier. Over five years I researched problems, tested ideas and shaped concepts, and I use AI-assisted tools to turn them into working prototypes.",
+      "My ambition is to build a globally competitive African technology company."
+    ],
+    "howTitle": "How I work",
+    "howBody": "Find the gap. Define the problem. Prototype fast with AI tools. Validate with real people."
+  },
+  "projectsTitle": "Projects",
+  "projects": [
+    {
+      "title": "Scanzy AI",
+      "tagline": "The AI Second Pair of Eyes.",
+      "description": "An AI-powered visual commerce platform designed to help users identify products through a camera, discover relevant information, compare prices, and find purchasing options across global marketplaces and nearby stores.",
+      "link": "",
+      "image": "",
+      "flagship": true,
+      "flagLabel": "Flagship",
+      "status": "Concept & prototype",
+      "plannedLabel": "Planned",
+      "features": "AI product recognition \u00b7 Visual product search \u00b7 Price comparison \u00b7 Nearby stores \u00b7 Multilingual support \u00b7 Global marketplace integrations \u00b7 Affiliate commerce \u00b7 Intelligent product explanations",
+      "note": "Planned features and integrations are not currently operational."
+    },
+    {
+      "title": "More Innovations in Development",
+      "tagline": "",
+      "description": "Additional projects are in development and kept confidential for now. Details are shared with serious partners on request.",
+      "link": "",
+      "image": "",
+      "flagship": false,
+      "flagLabel": "",
+      "status": "",
+      "plannedLabel": "",
+      "features": "",
+      "note": ""
+    }
+  ],
+  "expertise": {
+    "title": "Expertise",
+    "items": [
+      "AI Product Strategy",
+      "Product Ideation",
+      "Market Opportunity Analysis",
+      "Startup Strategy",
+      "AI-assisted Product Development",
+      "Prompt Engineering",
+      "UX/UI Product Design",
+      "Rapid Prototyping",
+      "Business Model Development",
+      "Digital Commerce",
+      "Technology Innovation",
+      "Entrepreneurial Leadership"
+    ],
+    "toolsTitle": "Tools and platforms I use",
+    "tools": "ChatGPT \u00b7 Claude \u00b7 Gemini \u00b7 Lovable \u00b7 Replit \u00b7 Base44 \u00b7 Floot \u00b7 Canva \u00b7 Notion",
+    "roleTitle": "Founder & CEO \u2014 Synapse Brand",
+    "roleBody": "Product vision and strategy, identifying market opportunities, building AI-assisted prototypes, coordinating development partnerships, preparing investor communications, developing business models.",
+    "partner": "Development partner: DigiBoffins Technologies, an external technical development partner (not a co-founder or internal team)."
+  },
+  "journey": {
+    "title": "Founder Journey",
+    "items": [
+      {
+        "done": true,
+        "status": "Completed",
+        "text": "Early interest in technology and entrepreneurship"
+      },
+      {
+        "done": true,
+        "status": "Completed",
+        "text": "Five years researching problems and developing concepts"
+      },
+      {
+        "done": true,
+        "status": "Completed",
+        "text": "Synapse Brand vision created"
+      },
+      {
+        "done": true,
+        "status": "Completed",
+        "text": "Scanzy AI concept and prototype"
+      },
+      {
+        "done": false,
+        "status": "Planned",
+        "text": "Exploring strategic development partnerships"
+      },
+      {
+        "done": false,
+        "status": "Planned",
+        "text": "Investor preparation and fundraising"
+      },
+      {
+        "done": false,
+        "status": "Planned",
+        "text": "Future product development and global expansion"
+      }
+    ]
+  },
+  "vision": {
+    "title": "Vision & Mission",
+    "visionTitle": "Vision",
+    "visionBody": "To build a globally significant technology ecosystem that creates intelligent solutions for everyday challenges and expands access to economic opportunities.",
+    "missionTitle": "Mission",
+    "missionBody": "To transform artificial intelligence into practical, accessible products that empower individuals, workers, and businesses.",
+    "note": "These are aspirations, not guaranteed outcomes. Synapse Brand is an emerging venture and is not presented as a legally incorporated company."
+  },
+  "investors": {
+    "title": "The Opportunity Is Already Here. The Question Is Who Will Build It?",
+    "intro": "Synapse Brand is exploring pre-seed funding and strategic partnerships. Two alternative proposed scopes:",
+    "amounts": [
+      {
+        "value": "$500,000",
+        "label": "Scanzy AI"
+      },
+      {
+        "value": "$1,000,000",
+        "label": "Broader Synapse Brand ecosystem"
+      }
+    ],
+    "note": "Proposed fundraising targets only. Not secured investments or company valuations. Pitch materials are shared only after an approved request.",
+    "capitalTitle": "Proposed use of capital",
+    "capital": "Product development \u00b7 AI infrastructure and APIs \u00b7 Market validation \u00b7 Testing \u00b7 User acquisition \u00b7 Operations \u00b7 Commercial partnerships \u00b7 Sustainable growth",
+    "cta1": "Request Pitch Deck",
+    "cta2": "Discuss Investment",
+    "cta3": "Request a Founder Meeting"
+  },
+  "contact": {
+    "title": "Let's Build Something Meaningful.",
+    "intro": "Investment \u00b7 Strategic partnerships \u00b7 AI product development \u00b7 Professional opportunities \u00b7 Consulting \u00b7 Media interviews \u00b7 General inquiries",
+    "email": "mohanwashington@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/mohan-washington-b69a87407",
+    "linkedinLabel": "LinkedIn",
+    "social": [],
+    "form": {
+      "name": "Full name",
+      "email": "Email",
+      "topic": "I'm reaching out about",
+      "topics": [
+        "Investment",
+        "Strategic partnership",
+        "AI product development",
+        "Professional opportunity",
+        "Consulting",
+        "Media interview",
+        "General inquiry"
+      ],
+      "message": "Message",
+      "submit": "Send message",
+      "success": "Your email app is opening with your message. If nothing opens, write to mohanwashington@gmail.com."
+    }
+  },
+  "footer": "\u00a9 2026 Mohan Washington. All rights reserved. Synapse Brand is an emerging venture.",
+  "media": {
+    "hero": [],
+    "stats": [],
+    "about": [],
+    "projects": [],
+    "expertise": [],
+    "journey": [],
+    "vision": [],
+    "investors": [],
+    "contact": []
+  },
+  "pages": []
+}
