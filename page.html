@@ -28,6 +28,11 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.15}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
 .btn.p{background:linear-gradient(135deg,var(--blue),var(--pur));border:0;color:#fff}
 footer{padding:36px 0;color:var(--mut);border-top:1px solid var(--line);margin-top:40px}
+.media-slot video.uploaded-video,.block video.uploaded-video,.gallery video.uploaded-video{display:block;width:100%;max-width:480px;height:auto;margin:0 auto;border:0;border-radius:24px;overflow:hidden;background:var(--bg2);box-shadow:0 0 0 1px color-mix(in srgb,var(--line) 70%,var(--blue)),0 28px 64px -30px color-mix(in srgb,var(--blue) 42%,transparent)}
+.media-slot video.uploaded-video.video-landscape,.block video.uploaded-video.video-landscape{max-width:800px}
+[data-media=hero]:empty{display:none}
+[data-media=hero]:not(:empty){margin-top:0;padding-bottom:24px}
+@media(max-width:800px){.media-slot video.uploaded-video,.block video.uploaded-video,.gallery video.uploaded-video{border-radius:20px}}
 </style>
 </head>
 <body>
