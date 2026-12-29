@@ -204,13 +204,7 @@
   },
   "footer": "© 2026 Mohan Washington. All rights reserved. Synapse Brand is an emerging venture.",
   "media": {
-    "hero": [
-      {
-        "type": "embed",
-        "url": "https://youtu.be/0AfsC-9pIo4?si=xzlaeShgutfXhBBU",
-        "title": "Video"
-      }
-    ],
+    "hero": [],
     "stats": [],
     "about": [],
     "projects": [],
