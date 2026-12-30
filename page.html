@@ -28,6 +28,20 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.15}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
 .btn.p{background:linear-gradient(135deg,var(--blue),var(--pur));border:0;color:#fff}
 footer{padding:36px 0;color:var(--mut);border-top:1px solid var(--line);margin-top:40px}
+footer .w{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
+.foot-copy{margin:0}
+.foot-links{display:flex;flex-wrap:wrap;gap:14px}
+.foot-links a{color:var(--mut);text-decoration:underline;text-underline-offset:2px}
+.foot-links a:hover{color:var(--ink)}
+.legal{padding:36px 0 12px}
+.legal h1{font-size:clamp(32px,5vw,48px);letter-spacing:-.03em;margin:0 0 12px}
+.legal .updated{color:var(--mut);margin:0 0 22px}
+.legal h2{font-size:clamp(20px,3vw,26px);margin:28px 0 10px}
+.legal h3{font-size:18px;margin:20px 0 8px}
+.legal p,.legal li{color:var(--mut)}
+.legal p{margin:0 0 12px}
+.legal ul{margin:0 0 14px;padding-left:1.2em}
+.legal a{color:var(--blue);text-decoration:underline;text-underline-offset:2px}
 .media-slot video.uploaded-video,.block video.uploaded-video,.gallery video.uploaded-video{display:block;width:100%;max-width:480px;height:auto;margin:0 auto;border:0;border-radius:24px;overflow:hidden;background:var(--bg2);box-shadow:0 0 0 1px color-mix(in srgb,var(--line) 70%,var(--blue)),0 28px 64px -30px color-mix(in srgb,var(--blue) 42%,transparent)}
 .media-slot video.uploaded-video.video-landscape,.block video.uploaded-video.video-landscape{max-width:800px}
 [data-media=hero]:empty{display:none}
