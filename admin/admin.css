@@ -13,6 +13,7 @@ h1,h2{font-family:'Space Grotesk',Inter,sans-serif;margin:0}
 label{display:grid;gap:6px;font-weight:500}
 input,textarea,select{width:100%;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--input);color:var(--ink)}
 textarea{min-height:110px;resize:vertical}
+textarea[data-path="legal.privacy.body"],textarea[data-path="legal.terms.body"]{min-height:420px}
 button,.ghost,.primary{border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);padding:10px 14px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
 .primary{background:var(--blue);border-color:var(--blue);color:#fff}
 .error{color:#f87171;min-height:1.2em;margin:0}

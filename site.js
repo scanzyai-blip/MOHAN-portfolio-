@@ -229,7 +229,7 @@
       text(document.getElementById('ok'), form.success);
     }
 
-    text(document.querySelector('footer .w'), content.footer);
+    text(document.querySelector('footer .foot-copy') || document.querySelector('footer .w'), content.footer);
 
     const navLinks = document.querySelector('nav.links');
     if (navLinks) {

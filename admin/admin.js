@@ -2,7 +2,7 @@
   const sections = [
     ['hero', 'Hero'], ['about', 'About'], ['projects', 'Projects'], ['expertise', 'Expertise'],
     ['journey', 'Journey'], ['vision', 'Vision'], ['investors', 'Investors'], ['contact', 'Contact'],
-    ['media', 'Media'], ['pages', 'Pages'], ['footer', 'Footer'], ['seo', 'SEO'], ['photo', 'Photo']
+    ['media', 'Media'], ['pages', 'Pages'], ['legal', 'Legal'], ['footer', 'Footer'], ['seo', 'SEO'], ['photo', 'Photo']
   ];
   let content = null;
   let current = 'hero';
@@ -159,6 +159,24 @@
         </div>
         <label>Upload image into this page<input type="file" accept="image/jpeg,image/png,image/webp" data-page-image="${i}"></label>
       </div>`).join('') + '<button type="button" id="add-page">Create page</button>';
+    } else if (current === 'legal') {
+      const legal = c.legal || {};
+      const privacy = legal.privacy || {};
+      const terms = legal.terms || {};
+      html = '<p class="muted">These pages are published at /privacy and /terms. Use a blank line between paragraphs. Start a line with ## for a section heading, ### for a subheading, and - for a bullet.</p>' +
+        '<div class="item"><strong>Privacy Policy</strong>' +
+        field('Title', privacy.title, 'legal.privacy.title') +
+        field('SEO title', privacy.seoTitle, 'legal.privacy.seoTitle') +
+        field('SEO description', privacy.seoDescription, 'legal.privacy.seoDescription', true) +
+        field('Effective date', privacy.effectiveDate, 'legal.privacy.effectiveDate') +
+        field('Page text', privacy.body, 'legal.privacy.body', true) +
+        '</div><div class="item"><strong>Terms of Use</strong>' +
+        field('Title', terms.title, 'legal.terms.title') +
+        field('SEO title', terms.seoTitle, 'legal.terms.seoTitle') +
+        field('SEO description', terms.seoDescription, 'legal.terms.seoDescription', true) +
+        field('Effective date', terms.effectiveDate, 'legal.terms.effectiveDate') +
+        field('Page text', terms.body, 'legal.terms.body', true) +
+        '</div>';
     } else if (current === 'footer') {
       html = field('Footer text', c.footer, 'footer', true);
     } else if (current === 'seo') {
@@ -327,6 +345,9 @@
     content = await fetch('/content.json', { cache: 'no-store' }).then((r) => r.json());
     content.pages = content.pages || [];
     content.media = content.media || {};
+    content.legal = content.legal || { privacy: {}, terms: {} };
+    content.legal.privacy = content.legal.privacy || {};
+    content.legal.terms = content.legal.terms || {};
     $('login').hidden = true;
     $('app').hidden = false;
     renderNav();
