@@ -108,10 +108,25 @@
       '</div></' + 'article>';
   }
 
+  function rich(text) {
+    return esc(text).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, function (_, label, href) {
+      return '<a href="' + href + '" target="_blank" rel="noopener">' + label + '</a>';
+    });
+  }
+
   function blockHtml(block) {
     if (!block) return '';
-    if (block.type === 'heading') return '<h2 class="block">' + esc(block.text || '') + '</h2>';
-    if (block.type === 'text') return '<p class="block">' + esc(block.text || '') + '</p>';
+    if (block.type === 'heading') return '<h2 class="block">' + rich(block.text || '') + '</h2>';
+    if (block.type === 'text') {
+      const lines = String(block.text || '').split('\n');
+      const items = lines.map(function (line) { return line.trim(); }).filter(Boolean);
+      if (items.length && items.every(function (line) { return line.indexOf('- ') === 0; })) {
+        return '<ul class="block">' + items.map(function (line) {
+          return '<li>' + rich(line.slice(2)) + '</li>';
+        }).join('') + '</ul>';
+      }
+      return '<p class="block">' + rich(block.text || '') + '</p>';
+    }
     if (block.type === 'button') {
       return '<p class="block"><a class="btn p" href="' + esc(block.href || '#') + '">' + esc(block.text || 'Open') + '</a></p>';
     }

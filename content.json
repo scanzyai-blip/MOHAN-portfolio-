@@ -1,6 +1,6 @@
 {
   "seo": {
-    "title": "Mohan Washington — Founder & CEO, Synapse Brand",
+    "title": "Mohan Washington \u2014 Founder & CEO, Synapse Brand",
     "description": "Mohan Washington, Founder & CEO of Synapse Brand. Building intelligent solutions for real-world problems.",
     "ogImage": "https://mohan-portfolio-neon.vercel.app/assets/og.jpg"
   },
@@ -47,7 +47,7 @@
   ],
   "yc": {
     "title": "Alignment with Y Combinator's startup ideas",
-    "body": "I believe six of my developed concepts align with thirteen startup opportunities highlighted by Y Combinator — approximately 46% alignment. This is my own assessment.",
+    "body": "I believe six of my developed concepts align with thirteen startup opportunities highlighted by Y Combinator \u2014 approximately 46% alignment. This is my own assessment.",
     "note": "Y Combinator has not endorsed, verified, accepted or funded any of these projects."
   },
   "about": {
@@ -71,7 +71,7 @@
       "flagLabel": "Flagship",
       "status": "Concept & prototype",
       "plannedLabel": "Planned",
-      "features": "AI product recognition · Visual product search · Price comparison · Nearby stores · Multilingual support · Global marketplace integrations · Affiliate commerce · Intelligent product explanations",
+      "features": "AI product recognition \u00b7 Visual product search \u00b7 Price comparison \u00b7 Nearby stores \u00b7 Multilingual support \u00b7 Global marketplace integrations \u00b7 Affiliate commerce \u00b7 Intelligent product explanations",
       "note": "Planned features and integrations are not currently operational."
     },
     {
@@ -105,8 +105,8 @@
       "Entrepreneurial Leadership"
     ],
     "toolsTitle": "Tools and platforms I use",
-    "tools": "ChatGPT · Claude · Gemini · Lovable · Replit · Base44 · Floot · Canva · Notion",
-    "roleTitle": "Founder & CEO — Synapse Brand",
+    "tools": "ChatGPT \u00b7 Claude \u00b7 Gemini \u00b7 Lovable \u00b7 Replit \u00b7 Base44 \u00b7 Floot \u00b7 Canva \u00b7 Notion",
+    "roleTitle": "Founder & CEO \u2014 Synapse Brand",
     "roleBody": "Product vision and strategy, identifying market opportunities, building AI-assisted prototypes, coordinating development partnerships, preparing investor communications, developing business models.",
     "partner": "Development partner: DigiBoffins Technologies, an external technical development partner (not a co-founder or internal team)."
   },
@@ -173,14 +173,14 @@
     ],
     "note": "Proposed fundraising targets only. Not secured investments or company valuations. Pitch materials are shared only after an approved request.",
     "capitalTitle": "Proposed use of capital",
-    "capital": "Product development · AI infrastructure and APIs · Market validation · Testing · User acquisition · Operations · Commercial partnerships · Sustainable growth",
+    "capital": "Product development \u00b7 AI infrastructure and APIs \u00b7 Market validation \u00b7 Testing \u00b7 User acquisition \u00b7 Operations \u00b7 Commercial partnerships \u00b7 Sustainable growth",
     "cta1": "Request Pitch Deck",
     "cta2": "Discuss Investment",
     "cta3": "Request a Founder Meeting"
   },
   "contact": {
     "title": "Let's Build Something Meaningful.",
-    "intro": "Investment · Strategic partnerships · AI product development · Professional opportunities · Consulting · Media interviews · General inquiries",
+    "intro": "Investment \u00b7 Strategic partnerships \u00b7 AI product development \u00b7 Professional opportunities \u00b7 Consulting \u00b7 Media interviews \u00b7 General inquiries",
     "email": "mohanwashington@gmail.com",
     "linkedin": "https://www.linkedin.com/in/mohan-washington-b69a87407",
     "linkedinLabel": "LinkedIn",
@@ -203,7 +203,7 @@
       "success": "Your email app is opening with your message. If nothing opens, write to mohanwashington@gmail.com."
     }
   },
-  "footer": "© 2026 Mohan Washington. All rights reserved. Synapse Brand is an emerging venture.",
+  "footer": "\u00a9 2026 Mohan Washington. All rights reserved. Synapse Brand is an emerging venture.",
   "media": {
     "hero": [
       {
@@ -227,7 +227,296 @@
   "newsroom": {
     "title": "Newsroom",
     "intro": "Updates from Mohan Washington.",
-    "empty": "No stories yet — check back soon.",
-    "posts": []
+    "empty": "No stories yet \u2014 check back soon.",
+    "posts": [
+      {
+        "title": "E-commerce in 2026: Record Holiday Sales, Big-Tech Profits and Africa's Online Surge",
+        "slug": "e-commerce-in-2026-record-holiday-sales-big-tech-profits-and-africas-online-surge",
+        "date": "2026-12-31",
+        "category": "Market Insights",
+        "excerpt": "A sourced briefing on 2026 e-commerce: ECDB's global forecast, platform results, record US holiday sales, and online growth in South Africa and at Jumia.",
+        "cover": "assets/newsroom-ecommerce-2026.jpg",
+        "coverAlt": "Abstract blue globe and light trails representing global online commerce",
+        "youtube": "https://www.youtube.com/watch?v=Z5MD_d5ckoI",
+        "seoTitle": "E-commerce in 2026: Record Holiday Sales, Big-Tech Profits and Africa's Online Surge",
+        "seoDescription": "A sourced briefing on 2026 e-commerce forecasts, platform results, US holiday records, and online growth in South Africa and at Jumia.",
+        "published": true,
+        "featured": true,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Online retail closed 2026 with record holiday volumes in the United States, mixed results at the largest platforms, and faster growth in parts of Africa. This briefing separates forecasts from reported results, and sales or revenue from profit. Cover image: original abstract illustration generated for this Newsroom."
+          },
+          {
+            "type": "heading",
+            "text": "Global outlook"
+          },
+          {
+            "type": "text",
+            "text": "ECDB forecast that global e-commerce in 2026 would reach $5.36 trillion, an increase of 8.6%. That figure is a forecast, not a reported full-year result, and the outlook is dated October 2025. [ECDB](https://ecommercenews.pl/wp-content/uploads/2026/01/ECDB_Global-eCommerce-Outlook-2026.pdf)"
+          },
+          {
+            "type": "heading",
+            "text": "Platform results"
+          },
+          {
+            "type": "text",
+            "text": "Amazon said third-quarter 2026 sales rose 12% to $201.9 billion, a figure that includes its AWS cloud business. Operating income was $28.1 billion, compared with $17.4 billion a year earlier. Net income was $20.7 billion, slightly below the prior $21.2 billion. [Amazon, 29 October 2026](https://finance.yahoo.com/markets/stocks/articles/amazon-com-announces-third-quarter-200100490.html)"
+          },
+          {
+            "type": "text",
+            "text": "Shopify reported third-quarter revenue up 32% to $3.74 billion. The value of goods sold on its platform was $119.1 billion, and operating income was $568 million. [Shopify, 3 November 2026](https://www.shopify.com/news/shopify-q3-2026-financial-results)"
+          },
+          {
+            "type": "text",
+            "text": "Alibaba said revenue for the quarter ended September 2026 rose 10% to $40.5 billion. China e-commerce revenue, however, fell 5%. [Alibaba, 19 November 2026](https://www.tradingview.com/news/business_wire:aa25cb580dfad:0-alibaba-group-announces-september-quarter-2026-results-and-interim-results-for-the-six-months-ended-september-30-2026/)"
+          },
+          {
+            "type": "text",
+            "text": "PDD, which owns Temu, reported third-quarter revenue of RMB 108.3 billion, almost the same as a year earlier. [Benzinga, 19 November 2026](https://www.benzinga.com/content/63424800/pdd-holdings-q3-2026-earnings-call-transcript) Shein's revenue fell 5.9% to $10.3 billion, mainly because of European trade rules. Adjusted net profit rose 27% to $790 million. [Reuters via Investing.com, 25 November 2026](https://www.investing.com/news/transcripts/earnings-call-transcript-shein-q3-2026-profit-rises-as-europe-weighs-on-sales-93CH-5050483)"
+          },
+          {
+            "type": "heading",
+            "text": "Holiday records"
+          },
+          {
+            "type": "text",
+            "text": "Adobe said US online spending reached a record $13.1 billion on Black Friday, up 11.1%, and a record $15.6 billion on Cyber Monday, up 9.5%. [Adobe holiday report, December 2026](https://business.adobe.com/resources/holiday-shopping-report) Across the five days of Cyber Week, US online sales reached $48.6 billion. [Yahoo Finance, 1 December 2026](https://finance.yahoo.com/markets/article/cyber-monday-breaks-record-for-biggest-online-shopping-day-ever-adobe-says-155448703.html)"
+          },
+          {
+            "type": "text",
+            "text": "Salesforce estimated that global online sales reached $352.4 billion, up 4.7%, between 24 and 30 November. AI influenced $77.5 billion of that total. Salesforce described the figure as an estimate combining company data and market modelling. [Salesforce, 3 December 2026](https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/)"
+          },
+          {
+            "type": "text",
+            "text": "Mastercard's preliminary data showed that from 1 November to 20 December, US online sales rose 13.7%, while in-store sales rose 2.9%. [Mastercard, 22 December 2026](https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html)"
+          },
+          {
+            "type": "text",
+            "text": "A Bloomberg video published on 27 November 2026 examined how AI is changing Black Friday. [Bloomberg \u2013 How AI Is Changing Black Friday](https://www.youtube.com/watch?v=Z5MD_d5ckoI)"
+          },
+          {
+            "type": "heading",
+            "text": "Africa and South Africa"
+          },
+          {
+            "type": "text",
+            "text": "South Africa's online sales were forecast to reach about R159 billion ($9.06 billion) in 2026, growth of about 22.5%. By mid-2026, online spending had for the first time reached 10% of total retail spend. [Forbes Africa, 25 December 2026](https://www.forbesafrica.com/focus/upfront/2026/12/25/the-cart-to-growth-south-africas-e-commerce-market-picks-up-speed/)"
+          },
+          {
+            "type": "text",
+            "text": "Takealot Group revenue for the six months ended September 2026 rose 27% in dollar terms to $571 million. [Daily Maverick, 26 November 2026](https://www.dailymaverick.co.za/article/2026-11-26-naspers-trades-near-term-profit-for-food-delivery-dominance-and-changes-how-it-measures-earnings/) Takealot remained the most used platform, cited by 35.3% of online shoppers. In September, Amazon.co.za overtook Temu and Shein in website visits; only Takealot ranked ahead of it. [IOL, 2 December 2026](https://iol.co.za/business/2026-12-02-where-south-africans-are-shopping-online-takealot-leads-but-rivals-are-catching-up/)"
+          },
+          {
+            "type": "text",
+            "text": "CNBC Africa covered South African shoppers during Black November on 13 November 2026. [CNBC Africa](https://www.youtube.com/watch?v=2-6loQpclE0)"
+          },
+          {
+            "type": "text",
+            "text": "Jumia said third-quarter revenue rose 33% to $60.7 million. The company remained loss-making, but its adjusted EBITDA loss narrowed from $14.0 million to $7.9 million. [Jumia, 18 November 2026](https://www.tradingview.com/news/acceswire:cca7bcbc9094b:0-jumia-reports-third-quarter-2026-results/)"
+          },
+          {
+            "type": "heading",
+            "text": "Key takeaways"
+          },
+          {
+            "type": "text",
+            "text": "- ECDB's October 2025 outlook forecast global e-commerce of $5.36 trillion in 2026, up 8.6%; that is a forecast, not a reported result.\n- Amazon's third-quarter sales rose 12% to $201.9 billion, including AWS; operating income rose to $28.1 billion, while net income was $20.7 billion, slightly below $21.2 billion a year earlier.\n- Adobe reported record US online spending of $13.1 billion on Black Friday and $15.6 billion on Cyber Monday.\n- South Africa's online sales were forecast at about R159 billion ($9.06 billion) in 2026, and online spend first reached 10% of retail by mid-2026.\n- Jumia's third-quarter revenue rose 33% to $60.7 million, while its adjusted EBITDA loss narrowed from $14.0 million to $7.9 million."
+          },
+          {
+            "type": "heading",
+            "text": "Sources"
+          },
+          {
+            "type": "text",
+            "text": "- [ECDB Global eCommerce Outlook 2026](https://ecommercenews.pl/wp-content/uploads/2026/01/ECDB_Global-eCommerce-Outlook-2026.pdf)\n- [Amazon third-quarter 2026 results, 29 October 2026](https://finance.yahoo.com/markets/stocks/articles/amazon-com-announces-third-quarter-200100490.html)\n- [Shopify Q3 2026 financial results, 3 November 2026](https://www.shopify.com/news/shopify-q3-2026-financial-results)\n- [Alibaba September quarter 2026 results, 19 November 2026](https://www.tradingview.com/news/business_wire:aa25cb580dfad:0-alibaba-group-announces-september-quarter-2026-results-and-interim-results-for-the-six-months-ended-september-30-2026/)\n- [PDD Holdings Q3 2026 earnings call transcript, Benzinga, 19 November 2026](https://www.benzinga.com/content/63424800/pdd-holdings-q3-2026-earnings-call-transcript)\n- [Shein Q3 2026 earnings call transcript, Reuters via Investing.com, 25 November 2026](https://www.investing.com/news/transcripts/earnings-call-transcript-shein-q3-2026-profit-rises-as-europe-weighs-on-sales-93CH-5050483)\n- [Adobe holiday shopping report, December 2026](https://business.adobe.com/resources/holiday-shopping-report)\n- [Yahoo Finance on Adobe Cyber Monday, 1 December 2026](https://finance.yahoo.com/markets/article/cyber-monday-breaks-record-for-biggest-online-shopping-day-ever-adobe-says-155448703.html)\n- [Salesforce Cyber Week results 2026, 3 December 2026](https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/)\n- [Mastercard holiday retail 2026 spending pulse, 22 December 2026](https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html)\n- [Forbes Africa on South Africa e-commerce, 25 December 2026](https://www.forbesafrica.com/focus/upfront/2026/12/25/the-cart-to-growth-south-africas-e-commerce-market-picks-up-speed/)\n- [Daily Maverick on Takealot Group, 26 November 2026](https://www.dailymaverick.co.za/article/2026-11-26-naspers-trades-near-term-profit-for-food-delivery-dominance-and-changes-how-it-measures-earnings/)\n- [IOL on South African online shopping, 2 December 2026](https://iol.co.za/business/2026-12-02-where-south-africans-are-shopping-online-takealot-leads-but-rivals-are-catching-up/)\n- [Jumia third-quarter 2026 results, 18 November 2026](https://www.tradingview.com/news/acceswire:cca7bcbc9094b:0-jumia-reports-third-quarter-2026-results/)\n- [Bloomberg \u2013 How AI Is Changing Black Friday, 27 November 2026](https://www.youtube.com/watch?v=Z5MD_d5ckoI)\n- [CNBC Africa on Black November shoppers, 13 November 2026](https://www.youtube.com/watch?v=2-6loQpclE0)"
+          }
+        ]
+      },
+      {
+        "title": "Price Comparison and AI Shopping in 2026: Google, PriceRunner, Idealo and the Rise of Shopping Agents",
+        "slug": "price-comparison-and-ai-shopping-in-2026-google-pricerunner-idealo-and-the-rise-of-shopping-agents",
+        "date": "2026-12-31",
+        "category": "Market Insights",
+        "excerpt": "Conflicting price-comparison market estimates, Idealo's growth, the PriceRunner ruling, the EU Google fine, and how AI shopping agents are changing purchase decisions.",
+        "cover": "assets/newsroom-price-comparison-2026.jpg",
+        "coverAlt": "Abstract price tags and a search lens representing price comparison",
+        "youtube": "https://www.youtube.com/watch?v=Nu0oegp7TSY",
+        "seoTitle": "Price Comparison and AI Shopping in 2026: Google, PriceRunner, Idealo and Shopping Agents",
+        "seoDescription": "Conflicting price-comparison estimates, Idealo, the PriceRunner ruling, the EU Google fine, and AI shopping agents in 2026.",
+        "published": true,
+        "featured": false,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Price comparison and AI shopping entered 2026 without a single agreed market size, while courts, regulators and platforms reshaped how product search is presented. The estimates below are labelled as estimates, and a court award is not treated as money already paid. Cover image: original abstract illustration generated for this Newsroom."
+          },
+          {
+            "type": "heading",
+            "text": "Conflicting market-size estimates"
+          },
+          {
+            "type": "text",
+            "text": "There is no agreed global figure for the price-comparison market. Dataintelo, writing on 3 December 2026, estimated that price-comparison company revenue in 2025 was $11.7 billion. [Dataintelo](https://dataintelo.com/report/global-price-comparison-websites-market) SRI, in September 2026, estimated $26.28 billion. [SRI](https://www.strategicrevenueinsights.com/industry/price-comparison-websites-pcws-market) Both figures are commercial estimates, and they sit far apart."
+          },
+          {
+            "type": "heading",
+            "text": "Idealo"
+          },
+          {
+            "type": "text",
+            "text": "Idealo said first-half 2026 revenue rose 22%, and revenue in markets outside Germany rose 36%. [Idealo, 16 September 2026](https://www.idealo.de/unternehmen/pressemitteilungen/idealo-reports-22-percent-revenue-growth-in-h1-2026) In March 2026, Idealo also placed its price comparison inside ChatGPT. [Idealo, 18 March 2026](https://www.idealo.de/unternehmen/pressemitteilungen/idealo-brings-trusted-price-comparison-to-chatgpt)"
+          },
+          {
+            "type": "heading",
+            "text": "PriceRunner, Google and the EU"
+          },
+          {
+            "type": "text",
+            "text": "A court ruled in favour of PriceRunner, owned by Klarna, in its case against Google, and awarded $1.97 billion in damages and interest. Google can appeal; the amount has not been paid. The case concerned Google placing its own shopping service ahead of others. [Klarna, 1 July 2026](https://www.klarna.com/international/press/klarna-has-received-a-favorable-ruling-in-pricerunner-litigation-awarding-damages-of-1-97-billion/)"
+          },
+          {
+            "type": "text",
+            "text": "The European Commission fined Google \u20ac890 million. Of that total, \u20ac460 million concerns how Google puts its own services, including shopping, ahead of others. [European Commission, 23 July 2026](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1670/IP_26_1670_EN.pdf) In mid-September 2026, Google began showing product search in Europe in a separate section for comparison sites. [Kelkoo, 5 October 2026](https://www.kelkoogroup.com/en/2026/10/googles-new-aggregator-unit-in-the-eu-what-merchants-need-to-know/)"
+          },
+          {
+            "type": "heading",
+            "text": "PriceCheck.co.za"
+          },
+          {
+            "type": "text",
+            "text": "PriceCheck.co.za, which operates in South Africa, said on 31 December 2026 that it compares more than 6.5 million products from more than 1,500 stores. [PriceCheck](https://www.pricecheck.co.za)"
+          },
+          {
+            "type": "heading",
+            "text": "AI shopping agents"
+          },
+          {
+            "type": "text",
+            "text": "A Harris Poll cited by Bloomberg found that nearly half of customers would reduce their store loyalty if AI found a cheaper price. [Bloomberg, 16 December 2026](https://www.bloomberg.com/news/articles/2026-12-16/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals)"
+          },
+          {
+            "type": "text",
+            "text": "A Forbes article on 2027 cited an Accenture survey in which 32% of customers were ready for AI to make a purchase decision within defined limits, while only 9% were ready for AI to drive the purchase entirely. [Forbes, 30 December 2026](https://www.forbes.com/sites/bernardmarr/2026/12/30/ai-agents-are-coming-for-your-shopping-cart-7-retail-trends-set-to-shake-up-2027/)"
+          },
+          {
+            "type": "text",
+            "text": "TechCrunch reported that Amazon partnered with the AI agent Instinct so shoppers could browse Amazon products in the United States. When paying, the shopper is handed over to Alexa. [TechCrunch, 21 December 2026](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/)"
+          },
+          {
+            "type": "text",
+            "text": "Bloomberg's 22 December 2026 video described AI shopping as widespread, while noting that customers still do not fully trust it at the point of payment. [Bloomberg \u2013 AI Shopping Goes Mainstream, With a Catch](https://www.youtube.com/watch?v=Nu0oegp7TSY) CNBC Television interviewed Klaviyo's leadership on Cyber Monday and shopping AI on 30 November 2026. [CNBC Television](https://www.youtube.com/watch?v=Fh84xFA7jVk)"
+          },
+          {
+            "type": "heading",
+            "text": "Key takeaways"
+          },
+          {
+            "type": "text",
+            "text": "- Dataintelo estimated 2025 price-comparison company revenue at $11.7 billion; SRI estimated $26.28 billion. Both are commercial estimates, not an agreed market size.\n- Idealo reported first-half 2026 revenue growth of 22%, and 36% outside Germany.\n- A court awarded PriceRunner $1.97 billion in damages and interest against Google; Google can appeal, and the sum has not been paid.\n- The European Commission fined Google \u20ac890 million, including \u20ac460 million tied to self-preferencing of services such as shopping.\n- An Accenture survey cited by Forbes found 32% of customers ready for AI to decide a purchase within set limits, and 9% ready for AI to drive the purchase entirely."
+          },
+          {
+            "type": "heading",
+            "text": "Sources"
+          },
+          {
+            "type": "text",
+            "text": "- [Dataintelo price comparison websites market, 3 December 2026](https://dataintelo.com/report/global-price-comparison-websites-market)\n- [SRI price comparison websites market, September 2026](https://www.strategicrevenueinsights.com/industry/price-comparison-websites-pcws-market)\n- [Idealo H1 2026 revenue growth, 16 September 2026](https://www.idealo.de/unternehmen/pressemitteilungen/idealo-reports-22-percent-revenue-growth-in-h1-2026)\n- [Idealo price comparison in ChatGPT, 18 March 2026](https://www.idealo.de/unternehmen/pressemitteilungen/idealo-brings-trusted-price-comparison-to-chatgpt)\n- [Klarna on the PriceRunner ruling, 1 July 2026](https://www.klarna.com/international/press/klarna-has-received-a-favorable-ruling-in-pricerunner-litigation-awarding-damages-of-1-97-billion/)\n- [European Commission Google fine, 23 July 2026](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1670/IP_26_1670_EN.pdf)\n- [Kelkoo on Google's EU aggregator unit, 5 October 2026](https://www.kelkoogroup.com/en/2026/10/googles-new-aggregator-unit-in-the-eu-what-merchants-need-to-know/)\n- [PriceCheck.co.za](https://www.pricecheck.co.za)\n- [Bloomberg on AI shopping and retail loyalty, 16 December 2026](https://www.bloomberg.com/news/articles/2026-12-16/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals)\n- [Forbes on AI agents and 2027 retail trends, 30 December 2026](https://www.forbes.com/sites/bernardmarr/2026/12/30/ai-agents-are-coming-for-your-shopping-cart-7-retail-trends-set-to-shake-up-2027/)\n- [TechCrunch on Instinct and Amazon, 21 December 2026](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/)\n- [Bloomberg \u2013 AI Shopping Goes Mainstream, With a Catch, 22 December 2026](https://www.youtube.com/watch?v=Nu0oegp7TSY)\n- [CNBC Television on Klaviyo, Cyber Monday and shopping AI, 30 November 2026](https://www.youtube.com/watch?v=Fh84xFA7jVk)"
+          }
+        ]
+      },
+      {
+        "title": "Affiliate Marketing in 2026: Commission Cuts, Creators and the AI Traffic Shift",
+        "slug": "affiliate-marketing-in-2026-commission-cuts-creators-and-the-ai-traffic-shift",
+        "date": "2026-12-31",
+        "category": "Market Insights",
+        "excerpt": "EMARKETER's US affiliate forecast, Adobe's Cyber Monday share, Amazon commission changes, and how creator sales and publisher traffic diverged in 2026.",
+        "cover": "assets/newsroom-affiliate-2026.jpg",
+        "coverAlt": "Abstract connected nodes and light trails representing affiliate and creator networks",
+        "youtube": "https://www.youtube.com/watch?v=C0L-bPeCuXM",
+        "seoTitle": "Affiliate Marketing in 2026: Commission Cuts, Creators and the AI Traffic Shift",
+        "seoDescription": "US affiliate spending, Cyber Monday's affiliate share, Amazon commission changes, and the creator and AI traffic shift in 2026.",
+        "published": true,
+        "featured": false,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Affiliate marketing in 2026 combined a higher US spending forecast, a large Cyber Monday contribution, commission pressure at Amazon, and a split between traffic and sales. The figures below keep sales, commissions and forecasts distinct. Cover image: original abstract illustration generated for this Newsroom."
+          },
+          {
+            "type": "heading",
+            "text": "US spending forecast"
+          },
+          {
+            "type": "text",
+            "text": "EMARKETER forecast that US affiliate spending in 2026 would exceed $14 billion, an increase of 11.4%. [EMARKETER, 22 September 2026](https://www.emarketer.com/content/affiliate-marketing-2026-forecast-report) No reliable global affiliate-spend figure was found."
+          },
+          {
+            "type": "heading",
+            "text": "Cyber Monday share"
+          },
+          {
+            "type": "text",
+            "text": "Adobe said that on Cyber Monday, affiliates and partners, including influencers, drove 25.1% of US retail online revenue. [Affiverse, 2 December 2026](https://www.affiversemedia.com/adobe-cyber-monday-affiliate-revenue-2026/)"
+          },
+          {
+            "type": "heading",
+            "text": "Amazon Associates"
+          },
+          {
+            "type": "text",
+            "text": "In May 2026 it was reported that Amazon had cut commissions for some publishers by up to 50%. [EMARKETER, 19 May 2026](https://www.emarketer.com/content/amazon-cuts-affiliate-commissions-by-up-50--raising-pressure-on-publishers) New Amazon Associates rules took effect on 14 April 2026 and tightened commission and paid-advertising requirements. [Amazon Associates](https://affiliate-program.amazon.com/help/operating/compare)"
+          },
+          {
+            "type": "heading",
+            "text": "Traffic and sales moving apart"
+          },
+          {
+            "type": "text",
+            "text": "Publishers that depend on Google faced pressure. Future's affiliate revenue fell 18% on an organic basis and stood at \u00a361.5 million in its latest financial year. Forbes Vetted's Cyber Week commissions more than doubled the previous level, even though page views fell 17%. In the UK during Cyber Week, creator revenue rose 51% and search-and-comparison revenue rose 21%, while coupon sites fell 7.5%. [Hello Partner, 15 December 2026](https://hellopartner.com/fewer-clicks-more-sales-as-affiliate-revenue-and-traffic-drift-apart/)"
+          },
+          {
+            "type": "heading",
+            "text": "Creator sales, not creator commissions"
+          },
+          {
+            "type": "text",
+            "text": "CreatorIQ said sales from creator affiliate links rose 302% in 2026 and reached $145.6 million. That figure is sales, not the commission creators received. Money that companies paid directly to creators on the same platform fell 1%. [Hello Partner, 17 December 2026](https://hellopartner.com/the-big-affiliate-shift-is-the-creator-economy-moving-towards-performance-based-partnerships/)"
+          },
+          {
+            "type": "heading",
+            "text": "Awin and Upfluence"
+          },
+          {
+            "type": "text",
+            "text": "The affiliate network Awin acquired Upfluence, a platform that connects companies with creators. Awin said creators are the fastest-growing partners on its platform. [AdExchanger, 30 November 2026](https://www.adexchanger.com/commerce/awin-acquires-upfluence-as-affiliate-marketing-converges-on-the-creator-economy/)"
+          },
+          {
+            "type": "heading",
+            "text": "YouTube Shopping"
+          },
+          {
+            "type": "text",
+            "text": "YouTube Creators published a 17 June 2026 video on earning commission by tagging products in YouTube videos through the YouTube Shopping affiliate programme. [YouTube Creators \u2013 YouTube Shopping Affiliate Program](https://www.youtube.com/watch?v=C0L-bPeCuXM) A later YouTube Creators video on 27 August 2026 said Amazon had joined the YouTube Shopping affiliate programme, and that eligible creators can tag Amazon products in their videos. [YouTube Creators](https://www.youtube.com/watch?v=bo9IbQB6LS8)"
+          },
+          {
+            "type": "heading",
+            "text": "Key takeaways"
+          },
+          {
+            "type": "text",
+            "text": "- EMARKETER forecast that US affiliate spending in 2026 would exceed $14 billion, up 11.4%; no reliable global figure was available.\n- Adobe said affiliates and partners drove 25.1% of US retail online revenue on Cyber Monday.\n- Amazon was reported to have cut some publishers' commissions by up to 50%, and new Associates rules took effect on 14 April 2026.\n- Future's affiliate revenue fell 18% organically to \u00a361.5 million, while Forbes Vetted's Cyber Week commissions more than doubled even as page views fell 17%.\n- CreatorIQ reported creator affiliate-link sales of $145.6 million, up 302%; that is sales, not commission paid to creators, and direct payments to creators on the same platform fell 1%."
+          },
+          {
+            "type": "heading",
+            "text": "Sources"
+          },
+          {
+            "type": "text",
+            "text": "- [EMARKETER affiliate marketing 2026 forecast, 22 September 2026](https://www.emarketer.com/content/affiliate-marketing-2026-forecast-report)\n- [Affiverse on Adobe Cyber Monday affiliate revenue, 2 December 2026](https://www.affiversemedia.com/adobe-cyber-monday-affiliate-revenue-2026/)\n- [EMARKETER on Amazon commission cuts, 19 May 2026](https://www.emarketer.com/content/amazon-cuts-affiliate-commissions-by-up-50--raising-pressure-on-publishers)\n- [Amazon Associates operating agreement](https://affiliate-program.amazon.com/help/operating/compare)\n- [Hello Partner on affiliate revenue and traffic, 15 December 2026](https://hellopartner.com/fewer-clicks-more-sales-as-affiliate-revenue-and-traffic-drift-apart/)\n- [Hello Partner on creator performance partnerships, 17 December 2026](https://hellopartner.com/the-big-affiliate-shift-is-the-creator-economy-moving-towards-performance-based-partnerships/)\n- [AdExchanger on Awin acquiring Upfluence, 30 November 2026](https://www.adexchanger.com/commerce/awin-acquires-upfluence-as-affiliate-marketing-converges-on-the-creator-economy/)\n- [YouTube Creators \u2013 YouTube Shopping Affiliate Program, 17 June 2026](https://www.youtube.com/watch?v=C0L-bPeCuXM)\n- [YouTube Creators on Amazon joining YouTube Shopping, 27 August 2026](https://www.youtube.com/watch?v=bo9IbQB6LS8)"
+          }
+        ]
+      }
+    ]
   }
 }
