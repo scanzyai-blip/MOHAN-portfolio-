@@ -276,8 +276,8 @@
         ${field('Date', post.date, 'newsroom.posts.' + i + '.date')}
         <label>Category
           <select data-path="newsroom.posts.${i}.category">
-            ${['Announcement', 'Product', 'Press', 'Event'].map((cat) => `<option value="${cat}" ${post.category === cat ? 'selected' : ''}>${cat}</option>`).join('')}
-            ${post.category && !['Announcement', 'Product', 'Press', 'Event'].includes(post.category) ? `<option value="${esc(post.category)}" selected>${esc(post.category)}</option>` : ''}
+            ${['Announcement', 'Product', 'Press', 'Event', 'Market Insights'].map((cat) => `<option value="${cat}" ${post.category === cat ? 'selected' : ''}>${cat}</option>`).join('')}
+            ${post.category && !['Announcement', 'Product', 'Press', 'Event', 'Market Insights'].includes(post.category) ? `<option value="${esc(post.category)}" selected>${esc(post.category)}</option>` : ''}
           </select>
         </label>
         ${field('Excerpt', post.excerpt, 'newsroom.posts.' + i + '.excerpt', true)}
