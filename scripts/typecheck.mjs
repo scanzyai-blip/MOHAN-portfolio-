@@ -25,6 +25,7 @@ const sources = (vercel.rewrites || []).map((rule) => rule.source);
 need(sources.indexOf('/newsroom') !== -1, 'vercel rewrite for /newsroom is required');
 need(sources.indexOf('/newsroom/:slug') !== -1, 'vercel rewrite for /newsroom/:slug is required');
 need(sources.indexOf('/newsroom') < sources.indexOf('/:slug'), '/newsroom rewrite must come before /:slug');
+need(vercel.outputDirectory === '.', 'Vercel outputDirectory must stay the static site root');
 
 if (errors.length) {
   errors.forEach((error) => console.error(error));
