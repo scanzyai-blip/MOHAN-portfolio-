@@ -80,6 +80,10 @@ module.exports = async function handler(req, res) {
   try {
     const body = await readJson(req);
     if (!validContent(body.content)) return send(res, 400, { error: 'Content is incomplete.' });
+    if (!body.content.newsroom || typeof body.content.newsroom !== 'object') {
+      body.content.newsroom = { title: 'Newsroom', intro: 'Updates from Mohan Washington.', empty: 'No stories yet — check back soon.', posts: [] };
+    }
+    if (!Array.isArray(body.content.newsroom.posts)) body.content.newsroom.posts = [];
 
     const files = [{
       path: 'content.json',

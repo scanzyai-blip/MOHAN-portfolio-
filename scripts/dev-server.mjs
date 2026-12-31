@@ -6,7 +6,7 @@ import { fileURLToPath } from 'url';
 
 const require = createRequire(import.meta.url);
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.jpg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp', '.ico': 'image/x-icon', '.svg': 'image/svg+xml' };
+const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.jpg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp', '.ico': 'image/x-icon', '.svg': 'image/svg+xml', '.mp4': 'video/mp4', '.webm': 'video/webm' };
 
 function sendFile(res, file) {
   fs.readFile(file, (err, data) => {
@@ -30,7 +30,9 @@ const server = http.createServer(async (req, res) => {
   let rel = decodeURIComponent(url.pathname);
   if (rel === '/') rel = '/index.html';
   if (rel === '/admin' || rel === '/admin/') rel = '/admin/index.html';
-  if (/^\/p\/[^/]+$/.test(rel) || (/^\/[a-z0-9-]+$/.test(rel) && !fs.existsSync(path.join(root, rel)))) rel = '/page.html';
+  if (rel === '/newsroom' || rel === '/newsroom/') rel = '/newsroom.html';
+  else if (/^\/newsroom\/[a-z0-9-]+\/?$/i.test(rel)) rel = '/newsroom.html';
+  else if (/^\/p\/[^/]+$/.test(rel) || (/^\/[a-z0-9-]+$/.test(rel) && !fs.existsSync(path.join(root, rel)))) rel = '/page.html';
   const file = path.join(root, rel);
   if (!file.startsWith(root)) { res.writeHead(403); res.end(); return; }
   if (!fs.existsSync(file) || fs.statSync(file).isDirectory()) {

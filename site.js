@@ -59,7 +59,8 @@
     text(document.querySelector('.logo'), content.brand);
     const nav = content.nav || {};
     document.querySelectorAll('nav.links a').forEach(function (a) {
-      const key = (a.getAttribute('href') || '').replace('#', '');
+      const href = a.getAttribute('href') || '';
+      const key = href.replace(/^#/, '').replace(/^\//, '');
       if (nav[key]) a.textContent = nav[key];
     });
     text(document.querySelector('header .btn.p'), nav.connect);
@@ -229,7 +230,11 @@
       text(document.getElementById('ok'), form.success);
     }
 
-    text(document.querySelector('footer .w'), content.footer);
+    const footCopy = document.querySelector('footer .foot-copy');
+    if (footCopy) text(footCopy, content.footer);
+    else text(document.querySelector('footer .w'), content.footer);
+    const footNews = document.querySelector('footer a[href="/newsroom"]');
+    if (footNews) text(footNews, nav.newsroom || 'Newsroom');
 
     const navLinks = document.querySelector('nav.links');
     if (navLinks) {

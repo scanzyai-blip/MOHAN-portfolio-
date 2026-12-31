@@ -1,6 +1,8 @@
 {
   "rewrites": [
     { "source": "/admin", "destination": "/admin/index.html" },
+    { "source": "/newsroom", "destination": "/newsroom.html" },
+    { "source": "/newsroom/:slug", "destination": "/newsroom.html" },
     { "source": "/p/:slug", "destination": "/page.html" },
     { "source": "/:slug", "destination": "/page.html" }
   ]
