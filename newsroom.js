@@ -126,9 +126,9 @@
     const text = encodeURIComponent(title + ' ' + url);
     return '<div class="share" role="group" aria-label="Share this story">' +
       '<button type="button" class="btn" data-copy="' + esc(url) + '">Copy link</button>' +
-      '<a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=' + encoded + '" target="_blank" rel="noopener">LinkedIn</a>' +
-      '<a class="btn" href="https://twitter.com/intent/tweet?url=' + encoded + '&text=' + encodeURIComponent(title) + '" target="_blank" rel="noopener">X</a>' +
-      '<a class="btn" href="https://wa.me/?text=' + text + '" target="_blank" rel="noopener">WhatsApp</a>' +
+      '<a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=' + encoded + '" target="_blank" rel="noopener" aria-label="Share on LinkedIn">LinkedIn</a>' +
+      '<a class="btn" href="https://twitter.com/intent/tweet?url=' + encoded + '&text=' + encodeURIComponent(title) + '" target="_blank" rel="noopener" aria-label="Share on X">Share on X</a>' +
+      '<a class="btn" href="https://wa.me/?text=' + text + '" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WhatsApp</a>' +
       '<p class="status" id="share-status" role="status"></p>' +
       '</div>';
   }

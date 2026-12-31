@@ -75,7 +75,7 @@ async function commitFiles(files, message) {
 module.exports = async function handler(req, res) {
   if (req.method !== 'POST') return send(res, 405, { error: 'Method not allowed' });
   if (!readSession(req)) return send(res, 401, { error: 'Please sign in again.' });
-  if (!process.env.GITHUB_TOKEN) return send(res, 503, { error: 'Publishing is not configured yet.' });
+  if (!process.env.GITHUB_TOKEN && process.env.LOCAL_ADMIN_SAVE !== '1') return send(res, 503, { error: 'Publishing is not configured yet.' });
 
   try {
     const body = await readJson(req);
