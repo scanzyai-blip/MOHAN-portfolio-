@@ -2,7 +2,7 @@
   const sections = [
     ['hero', 'Hero'], ['about', 'About'], ['projects', 'Projects'], ['expertise', 'Expertise'],
     ['journey', 'Journey'], ['vision', 'Vision'], ['investors', 'Investors'], ['contact', 'Contact'],
-    ['media', 'Media'], ['pages', 'Pages'], ['footer', 'Footer'], ['seo', 'SEO'], ['photo', 'Photo']
+    ['media', 'Media'], ['pages', 'Pages'], ['newsroom', 'Newsroom'], ['footer', 'Footer'], ['seo', 'SEO'], ['photo', 'Photo']
   ];
   let content = null;
   let current = 'hero';
@@ -130,6 +130,8 @@
         field('LinkedIn label', c.contact.linkedinLabel, 'contact.linkedinLabel');
     } else if (current === 'media') {
       html = Object.keys(c.media || {}).map((key) => `<h3>${esc(key)}</h3>` + mediaEditor('media.' + key, c.media[key])).join('');
+    } else if (current === 'newsroom') {
+      html = newsroomEditor();
     } else if (current === 'pages') {
       html = (c.pages || []).map((page, i) => `<div class="item">
         <strong>${esc(page.title || 'Untitled page')}</strong>
@@ -182,6 +184,12 @@
       else if (path === 'expertise.items') content.expertise.items = el.value.split('\n').map((s) => s.trim()).filter(Boolean);
       else setPath(content, path, el.value);
     });
+    newsroomState().posts.forEach((post) => {
+      post.slug = slugify(post.slug || post.title);
+    });
+    $('editor').querySelectorAll('select[data-path]').forEach((el) => {
+      setPath(content, el.dataset.path, el.value);
+    });
   }
 
   async function compressImage(file) {
@@ -222,12 +230,121 @@
     return getPath(content, path);
   }
 
+  function coverSrc(src) {
+    const value = String(src || '');
+    if (!value) return '';
+    if (/^(https?:|data:|\/)/.test(value)) return value;
+    return '/' + value.replace(/^\.\//, '');
+  }
+
+  function slugify(value) {
+    return String(value || 'story').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80) || 'story';
+  }
+
+  function today() {
+    return new Date().toISOString().slice(0, 10);
+  }
+
+  function youtubeOk(url) {
+    if (!url) return true;
+    try {
+      const host = new URL(url).hostname.replace(/^www\./, '');
+      return host === 'youtu.be' || host === 'youtube.com' || host === 'm.youtube.com' || host === 'youtube-nocookie.com';
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function newsroomState() {
+    content.newsroom = content.newsroom || { title: 'Newsroom', intro: 'Updates from Mohan Washington.', empty: 'No stories yet — check back soon.', posts: [] };
+    content.newsroom.posts = content.newsroom.posts || [];
+    return content.newsroom;
+  }
+
+  function newsroomEditor() {
+    const news = newsroomState();
+    return field('Newsroom title', news.title, 'newsroom.title') +
+      field('Intro', news.intro, 'newsroom.intro', true) +
+      field('Empty state text', news.empty, 'newsroom.empty') +
+      (news.posts.length ? '' : '<p class="muted">No stories yet. Create a post to publish it on /newsroom.</p>') +
+      news.posts.map((post, i) => `<div class="item">
+        <strong>${esc(post.title || 'Untitled story')}</strong>
+        <div class="muted">${post.published ? 'Published' : 'Draft'} · /newsroom/${esc(post.slug || '')}</div>
+        ${post.cover ? `<img class="preview" src="${esc(coverSrc(post.cover))}" alt="">` : ''}
+        ${field('Title', post.title, 'newsroom.posts.' + i + '.title')}
+        ${field('URL slug', post.slug, 'newsroom.posts.' + i + '.slug')}
+        ${field('Date', post.date, 'newsroom.posts.' + i + '.date')}
+        <label>Category
+          <select data-path="newsroom.posts.${i}.category">
+            ${['Announcement', 'Product', 'Press', 'Event'].map((cat) => `<option value="${cat}" ${post.category === cat ? 'selected' : ''}>${cat}</option>`).join('')}
+            ${post.category && !['Announcement', 'Product', 'Press', 'Event'].includes(post.category) ? `<option value="${esc(post.category)}" selected>${esc(post.category)}</option>` : ''}
+          </select>
+        </label>
+        ${field('Excerpt', post.excerpt, 'newsroom.posts.' + i + '.excerpt', true)}
+        ${field('Cover image path', post.cover, 'newsroom.posts.' + i + '.cover')}
+        ${field('Cover image alt text', post.coverAlt, 'newsroom.posts.' + i + '.coverAlt')}
+        <label>Upload cover image<input type="file" accept="image/jpeg,image/png,image/webp" data-news-cover="${i}"></label>
+        ${field('YouTube link', post.youtube, 'newsroom.posts.' + i + '.youtube')}
+        ${field('SEO title', post.seoTitle, 'newsroom.posts.' + i + '.seoTitle')}
+        ${field('SEO description', post.seoDescription, 'newsroom.posts.' + i + '.seoDescription', true)}
+        <label><input type="checkbox" data-path="newsroom.posts.${i}.published" ${post.published ? 'checked' : ''}> Published</label>
+        <label><input type="checkbox" data-path="newsroom.posts.${i}.featured" ${post.featured ? 'checked' : ''}> Featured</label>
+        ${(post.blocks || []).map((block, b) => `<div class="item">
+          <div>${esc(block.type)}</div>
+          ${block.type === 'image' ? field('Alt text', block.alt, 'newsroom.posts.' + i + '.blocks.' + b + '.alt') + field('Image path', block.src, 'newsroom.posts.' + i + '.blocks.' + b + '.src') : ''}
+          ${block.type === 'heading' || block.type === 'text' || block.type === 'button' ? field('Text', block.text, 'newsroom.posts.' + i + '.blocks.' + b + '.text', block.type === 'text') : ''}
+          ${block.type === 'button' ? field('Link', block.href, 'newsroom.posts.' + i + '.blocks.' + b + '.href') : ''}
+          <button type="button" data-remove-news-block="${i}" data-index="${b}">Remove block</button>
+        </div>`).join('')}
+        <div class="item-actions">
+          <button type="button" data-add-news-block="${i}" data-type="heading">Heading</button>
+          <button type="button" data-add-news-block="${i}" data-type="text">Text</button>
+          <button type="button" data-add-news-block="${i}" data-type="image">Image</button>
+          <button type="button" data-add-news-block="${i}" data-type="button">Button</button>
+          <button type="button" data-toggle-publish="${i}">${post.published ? 'Unpublish' : 'Publish'}</button>
+          <button type="button" data-remove="newsroom.posts" data-index="${i}">Delete story</button>
+        </div>
+        <label>Upload image into this story<input type="file" accept="image/jpeg,image/png,image/webp" data-news-image="${i}"></label>
+      </div>`).join('') + '<button type="button" id="add-news">Create story</button>';
+  }
+
   async function onEditorClick(e) {
     const t = e.target;
     if (t.id === 'add-project') { collect(); content.projects.push({ title: 'New project', tagline: '', description: '', link: '', image: '', flagship: false, status: '', plannedLabel: '', features: '', note: '', media: [] }); renderEditor(); }
     if (t.id === 'add-journey') { collect(); content.journey.items.push({ done: false, status: 'Planned', text: '' }); renderEditor(); }
     if (t.id === 'add-page') { collect(); content.pages.push({ title: 'New page', slug: 'new-page', navLabel: 'New page', seoTitle: 'New page', seoDescription: '', showInNav: false, blocks: [{ type: 'heading', text: 'New page' }] }); renderEditor(); }
-    if (t.dataset.remove) { collect(); getPath(content, t.dataset.remove).splice(Number(t.dataset.index), 1); renderEditor(); }
+    if (t.id === 'add-news') {
+      collect();
+      const posts = newsroomState().posts;
+      posts.unshift({
+        title: 'New story',
+        slug: 'new-story-' + Date.now().toString().slice(-4),
+        date: today(),
+        category: 'Announcement',
+        excerpt: '',
+        cover: '',
+        coverAlt: '',
+        youtube: '',
+        seoTitle: '',
+        seoDescription: '',
+        published: false,
+        featured: false,
+        blocks: [{ type: 'text', text: '' }]
+      });
+      renderEditor();
+    }
+    if (t.dataset.togglePublish) {
+      collect();
+      const post = newsroomState().posts[Number(t.dataset.togglePublish)];
+      if (post) post.published = !post.published;
+      renderEditor();
+    }
+    if (t.dataset.remove) {
+      collect();
+      if (t.dataset.remove === 'newsroom.posts' && !confirm('Delete this story?')) return;
+      getPath(content, t.dataset.remove).splice(Number(t.dataset.index), 1);
+      renderEditor();
+    }
     if (t.dataset.move) {
       collect();
       const list = getPath(content, t.dataset.move);
@@ -262,6 +379,19 @@
       content.pages[Number(t.dataset.removeBlock)].blocks.splice(Number(t.dataset.index), 1);
       renderEditor();
     }
+    if (t.dataset.addNewsBlock) {
+      collect();
+      const post = newsroomState().posts[Number(t.dataset.addNewsBlock)];
+      const type = t.dataset.type;
+      post.blocks = post.blocks || [];
+      post.blocks.push(type === 'button' ? { type, text: 'Open', href: '/' } : { type, text: '', src: '', alt: '' });
+      renderEditor();
+    }
+    if (t.dataset.removeNewsBlock) {
+      collect();
+      newsroomState().posts[Number(t.dataset.removeNewsBlock)].blocks.splice(Number(t.dataset.index), 1);
+      renderEditor();
+    }
   }
 
   async function onEditorChange(e) {
@@ -284,6 +414,19 @@
         content.pages[Number(t.dataset.pageImage)].blocks.push({ type: 'image', src, alt: '' });
         renderEditor();
       }
+      if (t.dataset.newsCover && t.files[0]) {
+        collect();
+        newsroomState().posts[Number(t.dataset.newsCover)].cover = await queueFile(t.files[0], 'image');
+        renderEditor();
+      }
+      if (t.dataset.newsImage && t.files[0]) {
+        collect();
+        const src = await queueFile(t.files[0], 'image');
+        const post = newsroomState().posts[Number(t.dataset.newsImage)];
+        post.blocks = post.blocks || [];
+        post.blocks.push({ type: 'image', src, alt: '' });
+        renderEditor();
+      }
       if (t.id === 'photo-file' && t.files[0]) {
         collect();
         const src = await queueFile(t.files[0], 'image');
@@ -298,6 +441,11 @@
 
   async function save() {
     collect();
+    const bad = newsroomState().posts.find((post) => post.youtube && !youtubeOk(post.youtube));
+    if (bad) {
+      toast('YouTube links must be youtube.com or youtu.be URLs.');
+      return;
+    }
     $('save').disabled = true;
     try {
       const res = await fetch('/api/save', {
@@ -327,6 +475,9 @@
     content = await fetch('/content.json', { cache: 'no-store' }).then((r) => r.json());
     content.pages = content.pages || [];
     content.media = content.media || {};
+    newsroomState();
+    content.nav = content.nav || {};
+    content.nav.newsroom = content.nav.newsroom || 'Newsroom';
     $('login').hidden = true;
     $('app').hidden = false;
     renderNav();

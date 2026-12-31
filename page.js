@@ -25,7 +25,9 @@
   fetch('/content.json', { cache: 'no-store' }).then(function (res) { return res.json(); }).then(function (content) {
     const page = (content.pages || []).find(function (item) { return item.slug === slug; });
     const root = document.getElementById('page');
-    document.getElementById('foot').textContent = content.footer || '';
+    const footCopy = document.querySelector('#foot .foot-copy');
+    if (footCopy) footCopy.textContent = content.footer || '';
+    else document.getElementById('foot').textContent = content.footer || '';
     if (!page) {
       document.title = 'Page not found — Mohan Washington';
       root.innerHTML = '<h1>Page not found</h1><p>This page could not be found.</p><p><a class="btn p" href="/">Back to home</a></p>';
