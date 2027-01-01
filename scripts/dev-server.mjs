@@ -28,6 +28,13 @@ const server = http.createServer(async (req, res) => {
     return;
   }
   let rel = decodeURIComponent(url.pathname);
+  const vercel = JSON.parse(fs.readFileSync(path.join(root, 'vercel.json'), 'utf8'));
+  const redirect = (vercel.redirects || []).find((rule) => rule.source === rel.replace(/\/+$/, '') || rule.source === rel);
+  if (redirect) {
+    res.writeHead(redirect.permanent ? 308 : 307, { Location: redirect.destination });
+    res.end();
+    return;
+  }
   if (rel === '/') rel = '/index.html';
   if (rel === '/admin' || rel === '/admin/') rel = '/admin/index.html';
   if (rel === '/newsroom' || rel === '/newsroom/') rel = '/newsroom.html';

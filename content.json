@@ -230,406 +230,406 @@
     "empty": "No stories yet — check back soon.",
     "posts": [
       {
-        "title": "SpaceXSI oo soo saartay nooc tijaabo ah oo Grok 5 ah",
-        "slug": "spacexsi-oo-soo-saartay-nooc-tijaabo-ah-oo-grok-5-ah",
+        "title": "SpaceXSI Opens a Grok 5 Beta",
+        "slug": "spacexsi-opens-grok-5-beta",
         "date": "2027-01-01",
         "category": "AI",
-        "excerpt": "SpaceXSI waxay 31 Disembar soo saartay Grok 5 tijaabo ah, Artificial Analysis-na waxay siisay 60 dhibcood.",
+        "excerpt": "SpaceXSI released a Grok 5 beta on 31 December, and Artificial Analysis scored the model at 60.",
         "cover": "assets/newsroom-grok-5-beta.jpg",
-        "coverAlt": "Sawir muujinaya gantaal iftiin leh iyo shabakad neural ah oo Grok 5 tilmaamaya",
+        "coverAlt": "Illustration of a luminous rocket and neural network representing Grok 5",
         "youtube": "https://www.youtube.com/watch?v=6am4KBZGsNk",
-        "seoTitle": "SpaceXSI oo soo saartay nooc tijaabo ah oo Grok 5 ah",
-        "seoDescription": "SpaceXSI waxay 31 Disembar soo saartay Grok 5 tijaabo ah, Artificial Analysis-na waxay siisay 60 dhibcood.",
+        "seoTitle": "SpaceXSI Opens a Grok 5 Beta",
+        "seoDescription": "SpaceXSI released a Grok 5 beta on 31 December, and Artificial Analysis scored the model at 60.",
         "published": true,
         "featured": true,
         "blocks": [
           {
             "type": "text",
-            "text": "SpaceXSI waxay 31 Disembar soo saartay nooc tijaabo ah oo Grok 5 ah. Moodalku wuxuu leeyahay 1.8 tiriliyan oo parameters ah, waxaana lagu tababaray 11 maalmood iyadoo la isticmaalay 220,000 GPU oo Nvidia ah. Sawirka daboolka: sawir asal ah oo Newsroom-kan loo sameeyay."
+            "text": "SpaceXSI released a beta version of Grok 5 on 31 December. The model has 1.8 trillion parameters and was trained for 11 days using 220,000 Nvidia GPUs. Cover image: original abstract illustration generated for this Newsroom."
           },
           {
             "type": "heading",
-            "text": "Qiimaynta Artificial Analysis"
+            "text": "Artificial Analysis evaluation"
           },
           {
             "type": "text",
-            "text": "Artificial Analysis waxay siisay 60 dhibcood, taas oo Grok 4.7 kaga sarreysay 25 dhibcood. Weli waxaa ka sarreeya Claude Opus 5.6 (65) iyo GPT-6.3 Astra (61)."
+            "text": "Artificial Analysis gave the model 60 points, 25 points higher than Grok 4.7. Claude Opus 5.6 (65) and GPT-6.3 Astra (61) still rank higher."
           },
           {
             "type": "heading",
-            "text": "Muuqaal"
+            "text": "Video"
           },
           {
             "type": "text",
-            "text": "Muuqaalka hoose wuxuu ka hadlayaa magaca Grok 5 iyo tijaabada la xiriirta. Ma aha muuqaal rasmi ah oo SpaceXSI soo saartay, mana sheegayo inuu daboolayo dhammaan natiijooyinka SiliconANGLE."
+            "text": "The video below discusses the Grok 5 name and the related beta. It is not an official video released by SpaceXSI, and it does not claim to cover all of the SiliconANGLE results."
           },
           {
             "type": "heading",
-            "text": "Xigasho"
+            "text": "Source"
           },
           {
             "type": "text",
-            "text": "[SiliconANGLE, 31 Disembar 2026](https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/)"
+            "text": "[SiliconANGLE, 31 December 2026](https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/)"
           }
         ]
       },
       {
-        "title": "Sharciga dhoofinta chips-ka oo maanta dhaqan galay",
-        "slug": "sharciga-dhoofinta-chips-ka-oo-maanta-dhaqan-galay",
+        "title": "Chip Export Law Takes Effect Today",
+        "slug": "chip-export-law-takes-effect-today",
         "date": "2027-01-01",
         "category": "AI",
-        "excerpt": "Export Controls Modernization Act wuxuu maanta dhaqan galay, isagoo Trump aanu saxiixin, wuxuuna caadi ahaan diidayaa in chips-ka Blackwell loo dhoofiyo Shiinaha.",
+        "excerpt": "The Export Controls Modernization Act took effect today without Trump's signature, and it generally denies exports of Nvidia Blackwell chips to China.",
         "cover": "assets/newsroom-chip-export-law.jpg",
-        "coverAlt": "Sawir muujinaya chip iyo quful oo tilmaamaya xakamaynta dhoofinta",
+        "coverAlt": "Illustration of a chip and padlock representing export controls",
         "youtube": "https://www.youtube.com/watch?v=QReUwi3aFsA",
-        "seoTitle": "Sharciga dhoofinta chips-ka oo maanta dhaqan galay",
-        "seoDescription": "Export Controls Modernization Act wuxuu 1 Janaayo 2027 dhaqan galay, wuxuuna xaddidayaa dhoofinta chips-ka Blackwell ee Shiinaha.",
+        "seoTitle": "Chip Export Law Takes Effect Today",
+        "seoDescription": "The Export Controls Modernization Act took effect on 1 January 2027 and restricts exports of Blackwell chips to China.",
         "published": true,
         "featured": false,
         "blocks": [
           {
             "type": "text",
-            "text": "Maanta (1 Janaayo 2027) wuxuu sharci ahaan dhaqan galay Export Controls Modernization Act, isagoo Trump aanu saxiixin. Aqalka Wakiilada waxay ku ansixiyeen 331-0. Sawirka daboolka: sawir asal ah oo Newsroom-kan loo sameeyay."
+            "text": "Today (1 January 2027), the Export Controls Modernization Act took effect as law, without Trump signing it. The House of Representatives approved it 331-0. Cover image: original abstract illustration generated for this Newsroom."
           },
           {
             "type": "heading",
-            "text": "Waxa sharcigu xaddidayo"
+            "text": "What the law restricts"
           },
           {
             "type": "text",
-            "text": "Sharcigu wuxuu caadi ahaan diidayaa in chips-ka Blackwell ee Nvidia loo dhoofiyo Shiinaha, wuxuuna xirayaa daloolkii Shiinuhu chips-kaas kaga isticmaali jirtay cloud-ka iyo fogaanta."
+            "text": "The law generally denies exports of Nvidia's Blackwell chips to China, and it closes the loophole through which China had been using those chips via the cloud and remote access."
           },
           {
             "type": "heading",
-            "text": "Muuqaal"
+            "text": "Video"
           },
           {
             "type": "text",
-            "text": "Muuqaalka PBS NewsHour ee hoose wuxuu ka hadlayaa sharciga xakamaynta dhoofinta chips-ka AI ee Mareykanka iyo Shiinaha. Waa daboolid la xiriirta sharcigan, mana aha warbixin gaar ah oo ku saabsan maalinta uu dhaqan galay."
+            "text": "The PBS NewsHour video below discusses the US law controlling AI chip exports to China. It is related coverage of this law, not a specific report on the day it took effect."
           },
           {
             "type": "heading",
-            "text": "Xigasho"
+            "text": "Source"
           },
           {
             "type": "text",
-            "text": "[The Hour Brief, 1 Janaayo 2027](https://www.thehourbrief.com/today/ai-news-today.html)"
+            "text": "[The Hour Brief, 1 January 2027](https://www.thehourbrief.com/today/ai-news-today.html)"
           }
         ]
       },
       {
-        "title": "Dario Amodei: Anthropic waxay ka badbaadday weerarradii toddobaadkan",
-        "slug": "dario-amodei-anthropic-waxay-ka-badbaadday-weerarradii-toddobaadkan",
+        "title": "Dario Amodei: Anthropic Avoided This Week's Attacks",
+        "slug": "dario-amodei-anthropic-avoided-this-weeks-attacks",
         "date": "2027-01-01",
         "category": "AI",
-        "excerpt": "Dario Amodei wuxuu 30 Disembar sheegay in Anthropic ka badbaadday weerarradii toddobaadkan, amniguna uu sanadkan noqon doono mudnaanta koowaad.",
+        "excerpt": "On 30 December, Dario Amodei said Anthropic had avoided this week's attacks and that security would be the company's top priority this year.",
         "cover": "assets/newsroom-anthropic-security.jpg",
-        "coverAlt": "Sawir muujinaya gaashaan iyo quful oo amniga AI tilmaamaya",
+        "coverAlt": "Illustration of a shield and padlock representing AI security",
         "youtube": "https://www.youtube.com/watch?v=GZ5yON9Bhpk",
-        "seoTitle": "Dario Amodei: Anthropic waxay ka badbaadday weerarradii toddobaadkan",
-        "seoDescription": "Dario Amodei wuxuu sheegay in Anthropic ka badbaadday weerarradii toddobaadkan, amniguna uu noqon doono mudnaanta koowaad.",
+        "seoTitle": "Dario Amodei: Anthropic Avoided This Week's Attacks",
+        "seoDescription": "Dario Amodei said Anthropic avoided this week's attacks and that security would become the company's top priority.",
         "published": true,
         "featured": false,
         "blocks": [
           {
             "type": "text",
-            "text": "Dario Amodei, oo ah madaxa Anthropic, ayaa 30 Disembar sheegay in shirkaddu ka badbaadday weerarradii toddobaadkan. Sawirka daboolka: sawir asal ah oo Newsroom-kan loo sameeyay."
+            "text": "Dario Amodei, the head of Anthropic, said on 30 December that the company had avoided this week's attacks. Cover image: original abstract illustration generated for this Newsroom."
           },
           {
             "type": "heading",
-            "text": "Amniga oo mudnaanta koowaad ah"
+            "text": "Security as the top priority"
           },
           {
             "type": "text",
-            "text": "Wuxuu yiri amnigu wuxuu sanadkan noqon doonaa mudnaanta koowaad, \"xitaa haddii ay taasi dib u dhigto horumarinta moodallada\"."
+            "text": "He said security would be the top priority this year, \"even if that delays model development\"."
           },
           {
             "type": "heading",
-            "text": "Muuqaal"
+            "text": "Video"
           },
           {
             "type": "text",
-            "text": "Muuqaalka Cleo Abram ee hoose waa wareysi lala yeeshay Dario Amodei oo ka hadlaya amniga iyo dib-u-dhigista horumarinta moodallada. Ma aha warbixin gaar ah oo ku saabsan qoraalkii 30 Disembar."
+            "text": "The Cleo Abram video below is an interview with Dario Amodei about security and delaying model development. It is not a specific report on the 30 December statement."
           },
           {
             "type": "heading",
-            "text": "Xigasho"
+            "text": "Source"
           },
           {
             "type": "text",
-            "text": "[AI News Briefing, 1 Janaayo 2027](https://news-insight-ai.web.app/en/news/20270101_ai-news-daily)"
+            "text": "[AI News Briefing, 1 January 2027](https://news-insight-ai.web.app/en/news/20270101_ai-news-daily)"
           }
         ]
       },
       {
-        "title": "Isticmaalayaasha Claude oo dacwad ka oogay Anthropic",
-        "slug": "isticmaalayaasha-claude-oo-dacwad-ka-oogay-anthropic",
+        "title": "Claude Users Sue Anthropic",
+        "slug": "claude-users-sue-anthropic",
         "date": "2027-01-01",
         "category": "AI",
-        "excerpt": "Laba isticmaale oo Claude ah ayaa 30 Disembar ka dacwooday Anthropic, iyagoo ku eedeeyay barnaamij qarsoon oo Umber Finch ah.",
+        "excerpt": "Two Claude users sued Anthropic on 30 December, alleging that a hidden program called Umber Finch had scanned users' computers.",
         "cover": "assets/newsroom-umber-finch.jpg",
-        "coverAlt": "Sawir muujinaya laptop iftiin qarsoon lagu baarayo",
+        "coverAlt": "Illustration of a laptop being scanned by hidden light",
         "youtube": "https://www.youtube.com/watch?v=uKQ7JmSFUok",
-        "seoTitle": "Isticmaalayaasha Claude oo dacwad ka oogay Anthropic",
-        "seoDescription": "Laba isticmaale oo Claude ah ayaa ka dacwooday Anthropic iyagoo ku eedeeyay barnaamijka qarsoon ee Umber Finch.",
+        "seoTitle": "Claude Users Sue Anthropic",
+        "seoDescription": "Two Claude users sued Anthropic, alleging that a hidden program called Umber Finch had scanned users' computers.",
         "published": true,
         "featured": false,
         "blocks": [
           {
             "type": "text",
-            "text": "Laba isticmaale oo Claude ah ayaa 30 Disembar ka dacwooday Anthropic maxkamad Maraykan ah, iyagoo codsanaya in dacwaddu noqoto mid wadareed (class action). Sawirka daboolka: sawir asal ah oo Newsroom-kan loo sameeyay."
+            "text": "Two Claude users sued Anthropic in a US court on 30 December, asking for the case to proceed as a class action. Cover image: original abstract illustration generated for this Newsroom."
           },
           {
             "type": "heading",
-            "text": "Eedeynta iyo jawaabta Anthropic"
+            "text": "The allegation and Anthropic's response"
           },
           {
             "type": "text",
-            "text": "Waxay ku eedeeyeen in barnaamij qarsoon oo loo yaqaan \"Umber Finch\" uu baaray kombiyuutarada isticmaalayaasha Free, Pro, Max iyo Ultra ee la hubiyay inta u dhaxaysay 15 iyo 27 Disembar. Anthropic waxay leedahay waxay ahayd tijaabo looga hortagayo khiyaanada, waxayna saamaysay wax ka yar 10% akoonnada."
+            "text": "They alleged that a hidden program known as \"Umber Finch\" scanned the computers of Free, Pro, Max and Ultra users who were checked between 15 and 27 December. Anthropic says it was a fraud-prevention test and that it affected fewer than 10% of accounts."
           },
           {
             "type": "heading",
-            "text": "Muuqaal"
+            "text": "Video"
           },
           {
             "type": "text",
-            "text": "Muuqaalka hoose wuxuu ka hadlayaa Umber Finch iyo sida Anthropic u sheegtay inay ahayd tijaabo. Waa daboolid la xiriirta mowduuca, mana aha warbixin gaar ah oo ku saabsan dacwadda maxkamadda."
+            "text": "The video below discusses Umber Finch and Anthropic's statement that it was a test. It is related coverage of the topic, not a specific report on the court case."
           },
           {
             "type": "heading",
-            "text": "Xigasho"
+            "text": "Source"
           },
           {
             "type": "text",
-            "text": "[Tom's Hardware, 31 Disembar 2026](https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27)"
+            "text": "[Tom's Hardware, 31 December 2026](https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27)"
           }
         ]
       },
       {
-        "title": "Shiinaha oo daabacay qabyada buuxda ee sharciga AI",
-        "slug": "shiinaha-oo-daabacay-qabyada-buuxda-ee-sharciga-ai",
+        "title": "China Publishes the Full Draft of Its AI Law",
+        "slug": "china-publishes-full-draft-ai-law",
         "date": "2027-01-01",
         "category": "AI",
-        "excerpt": "Golaha Shacabka ee Shiinaha wuxuu daabacay qabyada buuxda ee sharciga AI, dadweynuhuna waxay fikradooda soo gudbin karaan ilaa 29 Janaayo.",
+        "excerpt": "China's National People's Congress published the full draft of its AI law, and the public can submit comments until 29 January.",
         "cover": "assets/newsroom-china-ai-law.jpg",
-        "coverAlt": "Sawir muujinaya buug sharci iyo dubbe maxkamadeed",
+        "coverAlt": "Illustration of a law book and a judge's gavel",
         "youtube": "https://www.youtube.com/watch?v=B_XqKXHY-bg",
-        "seoTitle": "Shiinaha oo daabacay qabyada buuxda ee sharciga AI",
-        "seoDescription": "Shiinaha wuxuu daabacay qabyada sharciga AI, fikradaha dadweynaha waxayna soconayaan ilaa 29 Janaayo.",
+        "seoTitle": "China Publishes the Full Draft of Its AI Law",
+        "seoDescription": "China published the draft of its AI law, and public comments remain open until 29 January.",
         "published": true,
         "featured": false,
         "blocks": [
           {
             "type": "text",
-            "text": "Shiinaha waxaa Golaha Shacabka (NPC) ku daabacay qabyada buuxda ee sharciga AI, dadweynahuna waxay fikradooda soo gudbin karaan ilaa 29 Janaayo. Sawirka daboolka: sawir asal ah oo Newsroom-kan loo sameeyay."
+            "text": "China's National People's Congress (NPC) published the full draft of its AI law, and the public can submit comments until 29 January. Cover image: original abstract illustration generated for this Newsroom."
           },
           {
             "type": "heading",
-            "text": "Ganaaxa iyo go'aanka patent-ka"
+            "text": "The top fine and the patent ruling"
           },
           {
             "type": "text",
-            "text": "Ganaaxa ugu sarreeya waa 10 milyan yuan (qiyaastii $1.5 milyan). Maxkamadda Sare ee Shiinaha ayaa sidoo kale go'aamisay in AI aan lagu qori karin hal-abuure ahaan patent-ka."
+            "text": "The highest fine is 10 million yuan (about $1.5 million). China's Supreme People's Court has also ruled that AI cannot be named as an inventor on a patent."
           },
           {
             "type": "heading",
-            "text": "Muuqaal"
+            "text": "Video"
           },
           {
             "type": "text",
-            "text": "Muuqaalka hoose wuxuu ka hadlayaa xeerarka AI ee Shiinaha iyo qabyada sharciga ee loo gudbiyay NPC. Waa daboolid la xiriirta, mana aha warbixin gaar ah oo ku saabsan daabacaadda qabyada buuxda."
+            "text": "The video below discusses China's AI rules and the draft law submitted to the NPC. It is related coverage, not a specific report on publication of the full draft."
           },
           {
             "type": "heading",
-            "text": "Xigasho"
+            "text": "Source"
           },
           {
             "type": "text",
-            "text": "[AI News Briefing, 1 Janaayo 2027](https://news-insight-ai.web.app/en/news/20270101_ai-news-daily)"
+            "text": "[AI News Briefing, 1 January 2027](https://news-insight-ai.web.app/en/news/20270101_ai-news-daily)"
           }
         ]
       },
       {
-        "title": "Xeerar cusub oo Afrika ah oo 1 Janaayo dhaqan galay",
-        "slug": "xeerar-cusub-oo-afrika-ah-oo-1-janaayo-dhaqan-galay",
+        "title": "New African Tech Rules Take Effect on 1 January",
+        "slug": "new-african-tech-rules-take-effect-on-1-january",
         "date": "2027-01-01",
         "category": "Africa Tech",
-        "excerpt": "Nigeria, bangiyada, fintech-yada iyo shirkadaha lacagta mobaylka waa inay xogta lacag-bixinta ku kaydiyaan gudaha dalka, xeerar kale oo Tanzania iyo Botswana ahna way bilaabmeen.",
+        "excerpt": "In Nigeria, banks, fintechs and mobile-money companies must store payment data inside the country, and other rules in Tanzania and Botswana have also begun.",
         "cover": "assets/newsroom-africa-tech-rules.jpg",
-        "coverAlt": "Sawir muujinaya khariidadda Afrika oo xog iyo isku xirnaan leh",
+        "coverAlt": "Illustration of a map of Africa with data connections",
         "youtube": "https://www.youtube.com/watch?v=Q7d77Bh8HKg",
-        "seoTitle": "Xeerar cusub oo Afrika ah oo 1 Janaayo dhaqan galay",
-        "seoDescription": "Xeerarka 1 Janaayo 2027 waxay saameeyaan kaydinta xogta lacag-bixinta Nigeria, canshuurta, iyo xeerarka Tanzania iyo Botswana.",
+        "seoTitle": "New African Tech Rules Take Effect on 1 January",
+        "seoDescription": "The 1 January 2027 rules affect payment-data storage in Nigeria, tax, and rules in Tanzania and Botswana.",
         "published": true,
         "featured": false,
         "blocks": [
           {
             "type": "text",
-            "text": "1 Janaayo 2027 waxaa dhaqan galay xeerar cusub. Nigeria, bangiyada, fintech-yada iyo shirkadaha lacagta mobaylka waa inay xogta lacag-bixinta ku kaydiyaan gudaha dalka. Sahan NITDA sameysay Oktoobar wuxuu muujiyay in 22 ka mid ah 44 hay'adood aysan weli bilaabin wareejinta xogtooda. Sawirka daboolka: sawir asal ah oo Newsroom-kan loo sameeyay."
+            "text": "New rules took effect on 1 January 2027. In Nigeria, banks, fintechs and mobile-money companies must store payment data inside the country. An October survey by NITDA found that 22 of 44 institutions had not yet started moving their data. Cover image: original abstract illustration generated for this Newsroom."
           },
           {
             "type": "heading",
-            "text": "Canshuurta iyo stablecoin-yada"
+            "text": "Tax and stablecoins"
           },
           {
             "type": "text",
-            "text": "Shirkadaha shisheeye ee dakhligooda Nigeria ka yimaadaa uu gaaro ₦100 milyan ama ka badan hadda waxay galayaan canshuurta, waxaana lagu dabaqi karaa ugu yaraan 4% dakhligaas. Stablecoin-yada waxaa laga dhaafay canshuurta laga jaro lacag-bixinta (withholding tax)."
+            "text": "Foreign companies whose revenue from Nigeria reaches ₦100 million or more now enter the tax net, and at least 4% of that revenue can be applied. Stablecoins have been exempted from withholding tax on payments."
           },
           {
             "type": "heading",
-            "text": "Tanzania iyo Botswana"
+            "text": "Tanzania and Botswana"
           },
           {
             "type": "text",
-            "text": "Tanzania waxay bilaabaysaa inay hubiso in ganacsiyadu aqbalaan lacag-bixinta dijitaalka ah, Botswana-na bishan ayay ka bilaabanayaan xeerar cusub oo munaaradaha isgaarsiinta loo wada isticmaalo."
+            "text": "Tanzania is starting to check that businesses accept digital payments, and Botswana is beginning new rules this month on shared use of communications towers."
           },
           {
             "type": "heading",
-            "text": "Muuqaal"
+            "text": "Video"
           },
           {
             "type": "text",
-            "text": "Muuqaalka Channels Television ee hoose wuxuu ka hadlayaa xeerarka cusub ee CBN iyo kaydinta xogta Nigeria. Waa daboolid la xiriirta qaybta ugu weyn ee warbixintan, mana daboolayo dhammaan xeerarka Tanzania iyo Botswana."
+            "text": "The Channels Television video below discusses the new CBN rules and data storage in Nigeria. It is related coverage of the main part of this briefing, and it does not cover all of the Tanzania and Botswana rules."
           },
           {
             "type": "heading",
-            "text": "Xigasho"
+            "text": "Source"
           },
           {
             "type": "text",
-            "text": "[Silicon Africa, 30 Disembar 2026](https://siliconafrica.org/african-tech-rules-january-1-2027/)"
+            "text": "[Silicon Africa, 30 December 2026](https://siliconafrica.org/african-tech-rules-january-1-2027/)"
           }
         ]
       },
       {
-        "title": "Maalgelinta koowaad ee startups-ka yaryar ee Afrika oo yaraatay",
-        "slug": "maalgelinta-koowaad-ee-startups-ka-yaryar-ee-afrika-oo-yaraatay",
+        "title": "First-Cheque Funding for Small African Startups Declines",
+        "slug": "first-cheque-funding-for-small-african-startups-declines",
         "date": "2027-01-01",
         "category": "Africa Tech",
-        "excerpt": "Sida ay sheegtay Africa: The Big Deal, sagaalkii bilood ee ugu horreeyay 2026, 171 startup ayaa helay $100,000 ilaa $1 milyan, taas oo ka yaraatay 22%.",
+        "excerpt": "According to Africa: The Big Deal, 171 startups raised $100,000 to $1 million in the first nine months of 2026, a 22% decline.",
         "cover": "assets/newsroom-africa-startup-funding.jpg",
-        "coverAlt": "Sawir muujinaya geedo yaryar iyo iftiin weyn oo maalgelinta kala duwan tilmaamaya",
+        "coverAlt": "Illustration of small seedlings beside larger lights representing uneven startup funding",
         "youtube": "https://www.youtube.com/watch?v=bCnhDMSDEZg",
-        "seoTitle": "Maalgelinta koowaad ee startups-ka yaryar ee Afrika oo yaraatay",
-        "seoDescription": "Africa: The Big Deal waxay sheegtay in maalgelinta koowaad ee startups-ka yaryar ay yaraatay 22% sagaalkii bilood ee ugu horreeyay 2026.",
+        "seoTitle": "First-Cheque Funding for Small African Startups Declines",
+        "seoDescription": "Africa: The Big Deal said first-cheque funding for small startups fell 22% in the first nine months of 2026.",
         "published": true,
         "featured": false,
         "blocks": [
           {
             "type": "text",
-            "text": "Sida ay sheegtay Africa: The Big Deal, maalgelinta koowaad ee startups-ka yaryar waa yaraatay. Sawirka daboolka: sawir asal ah oo Newsroom-kan loo sameeyay."
+            "text": "According to Africa: The Big Deal, first funding for small startups has declined. Cover image: original abstract illustration generated for this Newsroom."
           },
           {
             "type": "heading",
-            "text": "Tirada iyo halka lacagtu tagtay"
+            "text": "The count and where the money went"
           },
           {
             "type": "text",
-            "text": "Sagaalkii bilood ee ugu horreeyay 2026, 171 startup ayaa helay $100,000 ilaa $1 milyan, halka xilligaas sanadkii hore ay ahaayeen 220 (hoos u dhac 22% ah). 83% lacagta waxay tagtay heshiisyo $10 milyan ama ka badan ah."
+            "text": "In the first nine months of 2026, 171 startups raised $100,000 to $1 million, compared with 220 in the same period a year earlier (a 22% decline). 83% of the money went to deals of $10 million or more."
           },
           {
             "type": "heading",
-            "text": "Muuqaal"
+            "text": "Video"
           },
           {
             "type": "text",
-            "text": "Muuqaalka TechCabal ee hoose wuxuu dib u eegayaa tiknoolajiyada Afrika 2026, wuxuuna ka hadlayaa yaraanshaha maalgelinta heerka hore. Waa daboolid la xiriirta, mana aha warbixin gaar ah oo ku saabsan maqaalka TechCabal ee 31 Disembar."
+            "text": "The TechCabal video below reviews African technology in 2026 and discusses the decline in early-stage funding. It is related coverage, not a specific report on TechCabal's 31 December article."
           },
           {
             "type": "heading",
-            "text": "Xigasho"
+            "text": "Source"
           },
           {
             "type": "text",
-            "text": "[TechCabal, 31 Disembar 2026](https://techcabal.com/2026/12/31/african-tech-investment-trends-2027/)"
+            "text": "[TechCabal, 31 December 2026](https://techcabal.com/2026/12/31/african-tech-investment-trends-2027/)"
           }
         ]
       },
       {
-        "title": "12 startup oo Afrika ah oo mudan in 2027 la kormeero",
-        "slug": "12-startup-oo-afrika-ah-oo-mudan-in-2027-la-kormeero",
+        "title": "12 African Startups to Watch in 2027",
+        "slug": "12-african-startups-to-watch-in-2027",
         "date": "2027-01-01",
         "category": "Africa Tech",
-        "excerpt": "Disrupt Africa waxay soo xushay 12 startup oo Afrika ah oo mid walba ururiyay wax ka yar $3 milyan, kuwaas oo ay ka mid tahay Bekia ee Masar.",
+        "excerpt": "Disrupt Africa selected 12 African startups that each raised less than $3 million, including Bekia in Egypt.",
         "cover": "assets/newsroom-africa-startups-watch.jpg",
-        "coverAlt": "Sawir muujinaya khariidadda Afrika oo xiddigo isku xiran leh",
+        "coverAlt": "Illustration of a map of Africa with connected stars",
         "youtube": "https://www.youtube.com/watch?v=XB3ciz4_lrE",
-        "seoTitle": "12 startup oo Afrika ah oo mudan in 2027 la kormeero",
-        "seoDescription": "Disrupt Africa waxay soo xushay 12 startup oo Afrika ah, oo ay ka mid tahay Bekia ee heshay $765,000 oo maalgashi seed ah.",
+        "seoTitle": "12 African Startups to Watch in 2027",
+        "seoDescription": "Disrupt Africa selected 12 African startups, including Bekia, which raised $765,000 in seed funding.",
         "published": true,
         "featured": false,
         "blocks": [
           {
             "type": "text",
-            "text": "Disrupt Africa waxay soo xushay 12 startup oo Afrika ah oo mudan in 2027 la kormeero, kuwaas oo mid walba ururiyay wax ka yar $3 milyan. Sawirka daboolka: sawir asal ah oo Newsroom-kan loo sameeyay."
+            "text": "Disrupt Africa selected 12 African startups worth watching in 2027, each of which raised less than $3 million. Cover image: original abstract illustration generated for this Newsroom."
           },
           {
             "type": "heading",
-            "text": "Bekia ee Masar"
+            "text": "Bekia in Egypt"
           },
           {
             "type": "text",
-            "text": "Waxaa ka mid ah Bekia ee Masar, oo heshay $765,000 oo maalgashi seed ah, Madica ayaana hoggaamisay."
+            "text": "They include Bekia in Egypt, which raised $765,000 in seed funding, led by Madica."
           },
           {
             "type": "heading",
-            "text": "Muuqaal"
+            "text": "Video"
           },
           {
             "type": "text",
-            "text": "Muuqaalka Bloomberg ee hoose wuxuu ka hadlayaa startups Afrika ah oo mudan in la kormeero. Ma aha liiska Disrupt Africa ee 2027, laakiin waa daboolid la xiriirta mowduuca startups-ka Afrika."
+            "text": "The Bloomberg video below discusses African startups worth watching. It is not Disrupt Africa's 2027 list, but it is related coverage of African startups."
           },
           {
             "type": "heading",
-            "text": "Xigasho"
+            "text": "Source"
           },
           {
             "type": "text",
-            "text": "[Disrupt Africa, 31 Disembar 2026](https://disruptafrica.com/2026/12/31/12-african-tech-startups-to-watch-in-2027/)"
+            "text": "[Disrupt Africa, 31 December 2026](https://disruptafrica.com/2026/12/31/12-african-tech-startups-to-watch-in-2027/)"
           }
         ]
       },
       {
-        "title": "Africa AiPreneur Prize: codsiyadu waxay furan yihiin ilaa 22 Janaayo",
-        "slug": "africa-aipreneur-prize-codsiyadu-waxay-furan-yihiin-ilaa-22-janaayo",
+        "title": "Africa AiPreneur Prize: Applications Open Until 22 January",
+        "slug": "africa-aipreneur-prize-applications-open-until-22-january",
         "date": "2027-01-01",
         "category": "Africa Tech",
-        "excerpt": "Cassava iyo AISCA waxay qaadanayaan codsiyada Africa AiPreneur Prize ilaa 22 Janaayo 2027, abaalmarinta koowaadna waa $200,000.",
+        "excerpt": "Cassava and AISCA are accepting Africa AiPreneur Prize applications until 22 January 2027, and the first prize is $200,000.",
         "cover": "assets/newsroom-aipreneur-prize.jpg",
-        "coverAlt": "Sawir muujinaya koob dahab ah iyo iftiin AI ah",
+        "coverAlt": "Illustration of a gold trophy and AI light",
         "youtube": "https://www.youtube.com/watch?v=P1rPiSxYagM",
-        "seoTitle": "Africa AiPreneur Prize: codsiyadu waxay furan yihiin ilaa 22 Janaayo",
-        "seoDescription": "Cassava iyo AISCA waxay qaadanayaan codsiyada Africa AiPreneur Prize ilaa 22 Janaayo 2027.",
+        "seoTitle": "Africa AiPreneur Prize: Applications Open Until 22 January",
+        "seoDescription": "Cassava and AISCA are accepting Africa AiPreneur Prize applications until 22 January 2027.",
         "published": true,
         "featured": false,
         "blocks": [
           {
             "type": "text",
-            "text": "Fursad: Cassava iyo AISCA waxay qaadanayaan codsiyada Africa AiPreneur Prize ilaa 22 Janaayo 2027. Sawirka daboolka: sawir asal ah oo Newsroom-kan loo sameeyay."
+            "text": "Opportunity: Cassava and AISCA are accepting Africa AiPreneur Prize applications until 22 January 2027. Cover image: original abstract illustration generated for this Newsroom."
           },
           {
             "type": "heading",
-            "text": "Abaalmarinta iyo finalka Kigali"
+            "text": "The prize and the Kigali final"
           },
           {
             "type": "text",
-            "text": "Abaalmarinta koowaad waa $200,000, 10-ka kooxood ee finalka gaarayaana waxay mashaariicdooda soo bandhigi doonaan Kigali 22 Maarso."
+            "text": "The first prize is $200,000, and the 10 teams that reach the final will present their projects in Kigali on 22 March."
           },
           {
             "type": "heading",
-            "text": "Muuqaal"
+            "text": "Video"
           },
           {
             "type": "text",
-            "text": "Muuqaalka TED ee hoose waa hadal uu jeediyay Hardy Pemhiwa, oo ah madaxa Cassava Technologies, kuna saabsan ganacsatada AI ee Afrika. Ma aha muuqaalka rasmiga ah ee Africa AiPreneur Prize, laakiin wuxuu la xiriiraa Cassava iyo hal-abuurka AI ee Afrika."
+            "text": "The TED video below is a talk by Hardy Pemhiwa, head of Cassava Technologies, about African AI entrepreneurs. It is not the official Africa AiPreneur Prize video, but it is related to Cassava and AI innovation in Africa."
           },
           {
             "type": "heading",
-            "text": "Xigasho"
+            "text": "Source"
           },
           {
             "type": "text",
-            "text": "[Opportunity Desk, 18 Disembar 2026](https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/)"
+            "text": "[Opportunity Desk, 18 December 2026](https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/)"
           }
         ]
       },
