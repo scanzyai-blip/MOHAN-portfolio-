@@ -3,10 +3,72 @@
   "buildCommand": "npm run lint && npm run typecheck && npm run build",
   "outputDirectory": ".",
   "rewrites": [
-    { "source": "/admin", "destination": "/admin/index.html" },
-    { "source": "/newsroom", "destination": "/newsroom.html" },
-    { "source": "/newsroom/:slug", "destination": "/newsroom.html" },
-    { "source": "/p/:slug", "destination": "/page.html" },
-    { "source": "/:slug", "destination": "/page.html" }
+    {
+      "source": "/admin",
+      "destination": "/admin/index.html"
+    },
+    {
+      "source": "/newsroom",
+      "destination": "/newsroom.html"
+    },
+    {
+      "source": "/newsroom/:slug",
+      "destination": "/newsroom.html"
+    },
+    {
+      "source": "/p/:slug",
+      "destination": "/page.html"
+    },
+    {
+      "source": "/:slug",
+      "destination": "/page.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/newsroom/spacexsi-oo-soo-saartay-nooc-tijaabo-ah-oo-grok-5-ah",
+      "destination": "/newsroom/spacexsi-opens-grok-5-beta",
+      "permanent": true
+    },
+    {
+      "source": "/newsroom/sharciga-dhoofinta-chips-ka-oo-maanta-dhaqan-galay",
+      "destination": "/newsroom/chip-export-law-takes-effect-today",
+      "permanent": true
+    },
+    {
+      "source": "/newsroom/dario-amodei-anthropic-waxay-ka-badbaadday-weerarradii-toddobaadkan",
+      "destination": "/newsroom/dario-amodei-anthropic-avoided-this-weeks-attacks",
+      "permanent": true
+    },
+    {
+      "source": "/newsroom/isticmaalayaasha-claude-oo-dacwad-ka-oogay-anthropic",
+      "destination": "/newsroom/claude-users-sue-anthropic",
+      "permanent": true
+    },
+    {
+      "source": "/newsroom/shiinaha-oo-daabacay-qabyada-buuxda-ee-sharciga-ai",
+      "destination": "/newsroom/china-publishes-full-draft-ai-law",
+      "permanent": true
+    },
+    {
+      "source": "/newsroom/xeerar-cusub-oo-afrika-ah-oo-1-janaayo-dhaqan-galay",
+      "destination": "/newsroom/new-african-tech-rules-take-effect-on-1-january",
+      "permanent": true
+    },
+    {
+      "source": "/newsroom/maalgelinta-koowaad-ee-startups-ka-yaryar-ee-afrika-oo-yaraatay",
+      "destination": "/newsroom/first-cheque-funding-for-small-african-startups-declines",
+      "permanent": true
+    },
+    {
+      "source": "/newsroom/12-startup-oo-afrika-ah-oo-mudan-in-2027-la-kormeero",
+      "destination": "/newsroom/12-african-startups-to-watch-in-2027",
+      "permanent": true
+    },
+    {
+      "source": "/newsroom/africa-aipreneur-prize-codsiyadu-waxay-furan-yihiin-ilaa-22-janaayo",
+      "destination": "/newsroom/africa-aipreneur-prize-applications-open-until-22-january",
+      "permanent": true
+    }
   ]
 }
