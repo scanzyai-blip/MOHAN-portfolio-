@@ -1,6 +1,6 @@
 {
   "seo": {
-    "title": "Mohan Washington \u2014 Founder & CEO, Synapse Brand",
+    "title": "Mohan Washington — Founder & CEO, Synapse Brand",
     "description": "Mohan Washington, Founder & CEO of Synapse Brand. Building intelligent solutions for real-world problems.",
     "ogImage": "https://mohan-portfolio-neon.vercel.app/assets/og.jpg"
   },
@@ -47,7 +47,7 @@
   ],
   "yc": {
     "title": "Alignment with Y Combinator's startup ideas",
-    "body": "I believe six of my developed concepts align with thirteen startup opportunities highlighted by Y Combinator \u2014 approximately 46% alignment. This is my own assessment.",
+    "body": "I believe six of my developed concepts align with thirteen startup opportunities highlighted by Y Combinator — approximately 46% alignment. This is my own assessment.",
     "note": "Y Combinator has not endorsed, verified, accepted or funded any of these projects."
   },
   "about": {
@@ -71,7 +71,7 @@
       "flagLabel": "Flagship",
       "status": "Concept & prototype",
       "plannedLabel": "Planned",
-      "features": "AI product recognition \u00b7 Visual product search \u00b7 Price comparison \u00b7 Nearby stores \u00b7 Multilingual support \u00b7 Global marketplace integrations \u00b7 Affiliate commerce \u00b7 Intelligent product explanations",
+      "features": "AI product recognition · Visual product search · Price comparison · Nearby stores · Multilingual support · Global marketplace integrations · Affiliate commerce · Intelligent product explanations",
       "note": "Planned features and integrations are not currently operational."
     },
     {
@@ -105,8 +105,8 @@
       "Entrepreneurial Leadership"
     ],
     "toolsTitle": "Tools and platforms I use",
-    "tools": "ChatGPT \u00b7 Claude \u00b7 Gemini \u00b7 Lovable \u00b7 Replit \u00b7 Base44 \u00b7 Floot \u00b7 Canva \u00b7 Notion",
-    "roleTitle": "Founder & CEO \u2014 Synapse Brand",
+    "tools": "ChatGPT · Claude · Gemini · Lovable · Replit · Base44 · Floot · Canva · Notion",
+    "roleTitle": "Founder & CEO — Synapse Brand",
     "roleBody": "Product vision and strategy, identifying market opportunities, building AI-assisted prototypes, coordinating development partnerships, preparing investor communications, developing business models.",
     "partner": "Development partner: DigiBoffins Technologies, an external technical development partner (not a co-founder or internal team)."
   },
@@ -173,14 +173,14 @@
     ],
     "note": "Proposed fundraising targets only. Not secured investments or company valuations. Pitch materials are shared only after an approved request.",
     "capitalTitle": "Proposed use of capital",
-    "capital": "Product development \u00b7 AI infrastructure and APIs \u00b7 Market validation \u00b7 Testing \u00b7 User acquisition \u00b7 Operations \u00b7 Commercial partnerships \u00b7 Sustainable growth",
+    "capital": "Product development · AI infrastructure and APIs · Market validation · Testing · User acquisition · Operations · Commercial partnerships · Sustainable growth",
     "cta1": "Request Pitch Deck",
     "cta2": "Discuss Investment",
     "cta3": "Request a Founder Meeting"
   },
   "contact": {
     "title": "Let's Build Something Meaningful.",
-    "intro": "Investment \u00b7 Strategic partnerships \u00b7 AI product development \u00b7 Professional opportunities \u00b7 Consulting \u00b7 Media interviews \u00b7 General inquiries",
+    "intro": "Investment · Strategic partnerships · AI product development · Professional opportunities · Consulting · Media interviews · General inquiries",
     "email": "mohanwashington@gmail.com",
     "linkedin": "https://www.linkedin.com/in/mohan-washington-b69a87407",
     "linkedinLabel": "LinkedIn",
@@ -203,7 +203,7 @@
       "success": "Your email app is opening with your message. If nothing opens, write to mohanwashington@gmail.com."
     }
   },
-  "footer": "\u00a9 2026 Mohan Washington. All rights reserved. Synapse Brand is an emerging venture.",
+  "footer": "© 2026 Mohan Washington. All rights reserved. Synapse Brand is an emerging venture.",
   "media": {
     "hero": [
       {
@@ -227,8 +227,412 @@
   "newsroom": {
     "title": "Newsroom",
     "intro": "Updates from Mohan Washington.",
-    "empty": "No stories yet \u2014 check back soon.",
+    "empty": "No stories yet — check back soon.",
     "posts": [
+      {
+        "title": "SpaceXSI oo soo saartay nooc tijaabo ah oo Grok 5 ah",
+        "slug": "spacexsi-oo-soo-saartay-nooc-tijaabo-ah-oo-grok-5-ah",
+        "date": "2027-01-01",
+        "category": "AI",
+        "excerpt": "SpaceXSI waxay 31 Disembar soo saartay Grok 5 tijaabo ah, Artificial Analysis-na waxay siisay 60 dhibcood.",
+        "cover": "assets/newsroom-grok-5-beta.jpg",
+        "coverAlt": "Sawir muujinaya gantaal iftiin leh iyo shabakad neural ah oo Grok 5 tilmaamaya",
+        "youtube": "https://www.youtube.com/watch?v=6am4KBZGsNk",
+        "seoTitle": "SpaceXSI oo soo saartay nooc tijaabo ah oo Grok 5 ah",
+        "seoDescription": "SpaceXSI waxay 31 Disembar soo saartay Grok 5 tijaabo ah, Artificial Analysis-na waxay siisay 60 dhibcood.",
+        "published": true,
+        "featured": true,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "SpaceXSI waxay 31 Disembar soo saartay nooc tijaabo ah oo Grok 5 ah. Moodalku wuxuu leeyahay 1.8 tiriliyan oo parameters ah, waxaana lagu tababaray 11 maalmood iyadoo la isticmaalay 220,000 GPU oo Nvidia ah. Sawirka daboolka: sawir asal ah oo Newsroom-kan loo sameeyay."
+          },
+          {
+            "type": "heading",
+            "text": "Qiimaynta Artificial Analysis"
+          },
+          {
+            "type": "text",
+            "text": "Artificial Analysis waxay siisay 60 dhibcood, taas oo Grok 4.7 kaga sarreysay 25 dhibcood. Weli waxaa ka sarreeya Claude Opus 5.6 (65) iyo GPT-6.3 Astra (61)."
+          },
+          {
+            "type": "heading",
+            "text": "Muuqaal"
+          },
+          {
+            "type": "text",
+            "text": "Muuqaalka hoose wuxuu ka hadlayaa magaca Grok 5 iyo tijaabada la xiriirta. Ma aha muuqaal rasmi ah oo SpaceXSI soo saartay, mana sheegayo inuu daboolayo dhammaan natiijooyinka SiliconANGLE."
+          },
+          {
+            "type": "heading",
+            "text": "Xigasho"
+          },
+          {
+            "type": "text",
+            "text": "[SiliconANGLE, 31 Disembar 2026](https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/)"
+          }
+        ]
+      },
+      {
+        "title": "Sharciga dhoofinta chips-ka oo maanta dhaqan galay",
+        "slug": "sharciga-dhoofinta-chips-ka-oo-maanta-dhaqan-galay",
+        "date": "2027-01-01",
+        "category": "AI",
+        "excerpt": "Export Controls Modernization Act wuxuu maanta dhaqan galay, isagoo Trump aanu saxiixin, wuxuuna caadi ahaan diidayaa in chips-ka Blackwell loo dhoofiyo Shiinaha.",
+        "cover": "assets/newsroom-chip-export-law.jpg",
+        "coverAlt": "Sawir muujinaya chip iyo quful oo tilmaamaya xakamaynta dhoofinta",
+        "youtube": "https://www.youtube.com/watch?v=QReUwi3aFsA",
+        "seoTitle": "Sharciga dhoofinta chips-ka oo maanta dhaqan galay",
+        "seoDescription": "Export Controls Modernization Act wuxuu 1 Janaayo 2027 dhaqan galay, wuxuuna xaddidayaa dhoofinta chips-ka Blackwell ee Shiinaha.",
+        "published": true,
+        "featured": false,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Maanta (1 Janaayo 2027) wuxuu sharci ahaan dhaqan galay Export Controls Modernization Act, isagoo Trump aanu saxiixin. Aqalka Wakiilada waxay ku ansixiyeen 331-0. Sawirka daboolka: sawir asal ah oo Newsroom-kan loo sameeyay."
+          },
+          {
+            "type": "heading",
+            "text": "Waxa sharcigu xaddidayo"
+          },
+          {
+            "type": "text",
+            "text": "Sharcigu wuxuu caadi ahaan diidayaa in chips-ka Blackwell ee Nvidia loo dhoofiyo Shiinaha, wuxuuna xirayaa daloolkii Shiinuhu chips-kaas kaga isticmaali jirtay cloud-ka iyo fogaanta."
+          },
+          {
+            "type": "heading",
+            "text": "Muuqaal"
+          },
+          {
+            "type": "text",
+            "text": "Muuqaalka PBS NewsHour ee hoose wuxuu ka hadlayaa sharciga xakamaynta dhoofinta chips-ka AI ee Mareykanka iyo Shiinaha. Waa daboolid la xiriirta sharcigan, mana aha warbixin gaar ah oo ku saabsan maalinta uu dhaqan galay."
+          },
+          {
+            "type": "heading",
+            "text": "Xigasho"
+          },
+          {
+            "type": "text",
+            "text": "[The Hour Brief, 1 Janaayo 2027](https://www.thehourbrief.com/today/ai-news-today.html)"
+          }
+        ]
+      },
+      {
+        "title": "Dario Amodei: Anthropic waxay ka badbaadday weerarradii toddobaadkan",
+        "slug": "dario-amodei-anthropic-waxay-ka-badbaadday-weerarradii-toddobaadkan",
+        "date": "2027-01-01",
+        "category": "AI",
+        "excerpt": "Dario Amodei wuxuu 30 Disembar sheegay in Anthropic ka badbaadday weerarradii toddobaadkan, amniguna uu sanadkan noqon doono mudnaanta koowaad.",
+        "cover": "assets/newsroom-anthropic-security.jpg",
+        "coverAlt": "Sawir muujinaya gaashaan iyo quful oo amniga AI tilmaamaya",
+        "youtube": "https://www.youtube.com/watch?v=GZ5yON9Bhpk",
+        "seoTitle": "Dario Amodei: Anthropic waxay ka badbaadday weerarradii toddobaadkan",
+        "seoDescription": "Dario Amodei wuxuu sheegay in Anthropic ka badbaadday weerarradii toddobaadkan, amniguna uu noqon doono mudnaanta koowaad.",
+        "published": true,
+        "featured": false,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Dario Amodei, oo ah madaxa Anthropic, ayaa 30 Disembar sheegay in shirkaddu ka badbaadday weerarradii toddobaadkan. Sawirka daboolka: sawir asal ah oo Newsroom-kan loo sameeyay."
+          },
+          {
+            "type": "heading",
+            "text": "Amniga oo mudnaanta koowaad ah"
+          },
+          {
+            "type": "text",
+            "text": "Wuxuu yiri amnigu wuxuu sanadkan noqon doonaa mudnaanta koowaad, \"xitaa haddii ay taasi dib u dhigto horumarinta moodallada\"."
+          },
+          {
+            "type": "heading",
+            "text": "Muuqaal"
+          },
+          {
+            "type": "text",
+            "text": "Muuqaalka Cleo Abram ee hoose waa wareysi lala yeeshay Dario Amodei oo ka hadlaya amniga iyo dib-u-dhigista horumarinta moodallada. Ma aha warbixin gaar ah oo ku saabsan qoraalkii 30 Disembar."
+          },
+          {
+            "type": "heading",
+            "text": "Xigasho"
+          },
+          {
+            "type": "text",
+            "text": "[AI News Briefing, 1 Janaayo 2027](https://news-insight-ai.web.app/en/news/20270101_ai-news-daily)"
+          }
+        ]
+      },
+      {
+        "title": "Isticmaalayaasha Claude oo dacwad ka oogay Anthropic",
+        "slug": "isticmaalayaasha-claude-oo-dacwad-ka-oogay-anthropic",
+        "date": "2027-01-01",
+        "category": "AI",
+        "excerpt": "Laba isticmaale oo Claude ah ayaa 30 Disembar ka dacwooday Anthropic, iyagoo ku eedeeyay barnaamij qarsoon oo Umber Finch ah.",
+        "cover": "assets/newsroom-umber-finch.jpg",
+        "coverAlt": "Sawir muujinaya laptop iftiin qarsoon lagu baarayo",
+        "youtube": "https://www.youtube.com/watch?v=uKQ7JmSFUok",
+        "seoTitle": "Isticmaalayaasha Claude oo dacwad ka oogay Anthropic",
+        "seoDescription": "Laba isticmaale oo Claude ah ayaa ka dacwooday Anthropic iyagoo ku eedeeyay barnaamijka qarsoon ee Umber Finch.",
+        "published": true,
+        "featured": false,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Laba isticmaale oo Claude ah ayaa 30 Disembar ka dacwooday Anthropic maxkamad Maraykan ah, iyagoo codsanaya in dacwaddu noqoto mid wadareed (class action). Sawirka daboolka: sawir asal ah oo Newsroom-kan loo sameeyay."
+          },
+          {
+            "type": "heading",
+            "text": "Eedeynta iyo jawaabta Anthropic"
+          },
+          {
+            "type": "text",
+            "text": "Waxay ku eedeeyeen in barnaamij qarsoon oo loo yaqaan \"Umber Finch\" uu baaray kombiyuutarada isticmaalayaasha Free, Pro, Max iyo Ultra ee la hubiyay inta u dhaxaysay 15 iyo 27 Disembar. Anthropic waxay leedahay waxay ahayd tijaabo looga hortagayo khiyaanada, waxayna saamaysay wax ka yar 10% akoonnada."
+          },
+          {
+            "type": "heading",
+            "text": "Muuqaal"
+          },
+          {
+            "type": "text",
+            "text": "Muuqaalka hoose wuxuu ka hadlayaa Umber Finch iyo sida Anthropic u sheegtay inay ahayd tijaabo. Waa daboolid la xiriirta mowduuca, mana aha warbixin gaar ah oo ku saabsan dacwadda maxkamadda."
+          },
+          {
+            "type": "heading",
+            "text": "Xigasho"
+          },
+          {
+            "type": "text",
+            "text": "[Tom's Hardware, 31 Disembar 2026](https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27)"
+          }
+        ]
+      },
+      {
+        "title": "Shiinaha oo daabacay qabyada buuxda ee sharciga AI",
+        "slug": "shiinaha-oo-daabacay-qabyada-buuxda-ee-sharciga-ai",
+        "date": "2027-01-01",
+        "category": "AI",
+        "excerpt": "Golaha Shacabka ee Shiinaha wuxuu daabacay qabyada buuxda ee sharciga AI, dadweynuhuna waxay fikradooda soo gudbin karaan ilaa 29 Janaayo.",
+        "cover": "assets/newsroom-china-ai-law.jpg",
+        "coverAlt": "Sawir muujinaya buug sharci iyo dubbe maxkamadeed",
+        "youtube": "https://www.youtube.com/watch?v=B_XqKXHY-bg",
+        "seoTitle": "Shiinaha oo daabacay qabyada buuxda ee sharciga AI",
+        "seoDescription": "Shiinaha wuxuu daabacay qabyada sharciga AI, fikradaha dadweynaha waxayna soconayaan ilaa 29 Janaayo.",
+        "published": true,
+        "featured": false,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Shiinaha waxaa Golaha Shacabka (NPC) ku daabacay qabyada buuxda ee sharciga AI, dadweynahuna waxay fikradooda soo gudbin karaan ilaa 29 Janaayo. Sawirka daboolka: sawir asal ah oo Newsroom-kan loo sameeyay."
+          },
+          {
+            "type": "heading",
+            "text": "Ganaaxa iyo go'aanka patent-ka"
+          },
+          {
+            "type": "text",
+            "text": "Ganaaxa ugu sarreeya waa 10 milyan yuan (qiyaastii $1.5 milyan). Maxkamadda Sare ee Shiinaha ayaa sidoo kale go'aamisay in AI aan lagu qori karin hal-abuure ahaan patent-ka."
+          },
+          {
+            "type": "heading",
+            "text": "Muuqaal"
+          },
+          {
+            "type": "text",
+            "text": "Muuqaalka hoose wuxuu ka hadlayaa xeerarka AI ee Shiinaha iyo qabyada sharciga ee loo gudbiyay NPC. Waa daboolid la xiriirta, mana aha warbixin gaar ah oo ku saabsan daabacaadda qabyada buuxda."
+          },
+          {
+            "type": "heading",
+            "text": "Xigasho"
+          },
+          {
+            "type": "text",
+            "text": "[AI News Briefing, 1 Janaayo 2027](https://news-insight-ai.web.app/en/news/20270101_ai-news-daily)"
+          }
+        ]
+      },
+      {
+        "title": "Xeerar cusub oo Afrika ah oo 1 Janaayo dhaqan galay",
+        "slug": "xeerar-cusub-oo-afrika-ah-oo-1-janaayo-dhaqan-galay",
+        "date": "2027-01-01",
+        "category": "Africa Tech",
+        "excerpt": "Nigeria, bangiyada, fintech-yada iyo shirkadaha lacagta mobaylka waa inay xogta lacag-bixinta ku kaydiyaan gudaha dalka, xeerar kale oo Tanzania iyo Botswana ahna way bilaabmeen.",
+        "cover": "assets/newsroom-africa-tech-rules.jpg",
+        "coverAlt": "Sawir muujinaya khariidadda Afrika oo xog iyo isku xirnaan leh",
+        "youtube": "https://www.youtube.com/watch?v=Q7d77Bh8HKg",
+        "seoTitle": "Xeerar cusub oo Afrika ah oo 1 Janaayo dhaqan galay",
+        "seoDescription": "Xeerarka 1 Janaayo 2027 waxay saameeyaan kaydinta xogta lacag-bixinta Nigeria, canshuurta, iyo xeerarka Tanzania iyo Botswana.",
+        "published": true,
+        "featured": false,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "1 Janaayo 2027 waxaa dhaqan galay xeerar cusub. Nigeria, bangiyada, fintech-yada iyo shirkadaha lacagta mobaylka waa inay xogta lacag-bixinta ku kaydiyaan gudaha dalka. Sahan NITDA sameysay Oktoobar wuxuu muujiyay in 22 ka mid ah 44 hay'adood aysan weli bilaabin wareejinta xogtooda. Sawirka daboolka: sawir asal ah oo Newsroom-kan loo sameeyay."
+          },
+          {
+            "type": "heading",
+            "text": "Canshuurta iyo stablecoin-yada"
+          },
+          {
+            "type": "text",
+            "text": "Shirkadaha shisheeye ee dakhligooda Nigeria ka yimaadaa uu gaaro ₦100 milyan ama ka badan hadda waxay galayaan canshuurta, waxaana lagu dabaqi karaa ugu yaraan 4% dakhligaas. Stablecoin-yada waxaa laga dhaafay canshuurta laga jaro lacag-bixinta (withholding tax)."
+          },
+          {
+            "type": "heading",
+            "text": "Tanzania iyo Botswana"
+          },
+          {
+            "type": "text",
+            "text": "Tanzania waxay bilaabaysaa inay hubiso in ganacsiyadu aqbalaan lacag-bixinta dijitaalka ah, Botswana-na bishan ayay ka bilaabanayaan xeerar cusub oo munaaradaha isgaarsiinta loo wada isticmaalo."
+          },
+          {
+            "type": "heading",
+            "text": "Muuqaal"
+          },
+          {
+            "type": "text",
+            "text": "Muuqaalka Channels Television ee hoose wuxuu ka hadlayaa xeerarka cusub ee CBN iyo kaydinta xogta Nigeria. Waa daboolid la xiriirta qaybta ugu weyn ee warbixintan, mana daboolayo dhammaan xeerarka Tanzania iyo Botswana."
+          },
+          {
+            "type": "heading",
+            "text": "Xigasho"
+          },
+          {
+            "type": "text",
+            "text": "[Silicon Africa, 30 Disembar 2026](https://siliconafrica.org/african-tech-rules-january-1-2027/)"
+          }
+        ]
+      },
+      {
+        "title": "Maalgelinta koowaad ee startups-ka yaryar ee Afrika oo yaraatay",
+        "slug": "maalgelinta-koowaad-ee-startups-ka-yaryar-ee-afrika-oo-yaraatay",
+        "date": "2027-01-01",
+        "category": "Africa Tech",
+        "excerpt": "Sida ay sheegtay Africa: The Big Deal, sagaalkii bilood ee ugu horreeyay 2026, 171 startup ayaa helay $100,000 ilaa $1 milyan, taas oo ka yaraatay 22%.",
+        "cover": "assets/newsroom-africa-startup-funding.jpg",
+        "coverAlt": "Sawir muujinaya geedo yaryar iyo iftiin weyn oo maalgelinta kala duwan tilmaamaya",
+        "youtube": "https://www.youtube.com/watch?v=bCnhDMSDEZg",
+        "seoTitle": "Maalgelinta koowaad ee startups-ka yaryar ee Afrika oo yaraatay",
+        "seoDescription": "Africa: The Big Deal waxay sheegtay in maalgelinta koowaad ee startups-ka yaryar ay yaraatay 22% sagaalkii bilood ee ugu horreeyay 2026.",
+        "published": true,
+        "featured": false,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Sida ay sheegtay Africa: The Big Deal, maalgelinta koowaad ee startups-ka yaryar waa yaraatay. Sawirka daboolka: sawir asal ah oo Newsroom-kan loo sameeyay."
+          },
+          {
+            "type": "heading",
+            "text": "Tirada iyo halka lacagtu tagtay"
+          },
+          {
+            "type": "text",
+            "text": "Sagaalkii bilood ee ugu horreeyay 2026, 171 startup ayaa helay $100,000 ilaa $1 milyan, halka xilligaas sanadkii hore ay ahaayeen 220 (hoos u dhac 22% ah). 83% lacagta waxay tagtay heshiisyo $10 milyan ama ka badan ah."
+          },
+          {
+            "type": "heading",
+            "text": "Muuqaal"
+          },
+          {
+            "type": "text",
+            "text": "Muuqaalka TechCabal ee hoose wuxuu dib u eegayaa tiknoolajiyada Afrika 2026, wuxuuna ka hadlayaa yaraanshaha maalgelinta heerka hore. Waa daboolid la xiriirta, mana aha warbixin gaar ah oo ku saabsan maqaalka TechCabal ee 31 Disembar."
+          },
+          {
+            "type": "heading",
+            "text": "Xigasho"
+          },
+          {
+            "type": "text",
+            "text": "[TechCabal, 31 Disembar 2026](https://techcabal.com/2026/12/31/african-tech-investment-trends-2027/)"
+          }
+        ]
+      },
+      {
+        "title": "12 startup oo Afrika ah oo mudan in 2027 la kormeero",
+        "slug": "12-startup-oo-afrika-ah-oo-mudan-in-2027-la-kormeero",
+        "date": "2027-01-01",
+        "category": "Africa Tech",
+        "excerpt": "Disrupt Africa waxay soo xushay 12 startup oo Afrika ah oo mid walba ururiyay wax ka yar $3 milyan, kuwaas oo ay ka mid tahay Bekia ee Masar.",
+        "cover": "assets/newsroom-africa-startups-watch.jpg",
+        "coverAlt": "Sawir muujinaya khariidadda Afrika oo xiddigo isku xiran leh",
+        "youtube": "https://www.youtube.com/watch?v=XB3ciz4_lrE",
+        "seoTitle": "12 startup oo Afrika ah oo mudan in 2027 la kormeero",
+        "seoDescription": "Disrupt Africa waxay soo xushay 12 startup oo Afrika ah, oo ay ka mid tahay Bekia ee heshay $765,000 oo maalgashi seed ah.",
+        "published": true,
+        "featured": false,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Disrupt Africa waxay soo xushay 12 startup oo Afrika ah oo mudan in 2027 la kormeero, kuwaas oo mid walba ururiyay wax ka yar $3 milyan. Sawirka daboolka: sawir asal ah oo Newsroom-kan loo sameeyay."
+          },
+          {
+            "type": "heading",
+            "text": "Bekia ee Masar"
+          },
+          {
+            "type": "text",
+            "text": "Waxaa ka mid ah Bekia ee Masar, oo heshay $765,000 oo maalgashi seed ah, Madica ayaana hoggaamisay."
+          },
+          {
+            "type": "heading",
+            "text": "Muuqaal"
+          },
+          {
+            "type": "text",
+            "text": "Muuqaalka Bloomberg ee hoose wuxuu ka hadlayaa startups Afrika ah oo mudan in la kormeero. Ma aha liiska Disrupt Africa ee 2027, laakiin waa daboolid la xiriirta mowduuca startups-ka Afrika."
+          },
+          {
+            "type": "heading",
+            "text": "Xigasho"
+          },
+          {
+            "type": "text",
+            "text": "[Disrupt Africa, 31 Disembar 2026](https://disruptafrica.com/2026/12/31/12-african-tech-startups-to-watch-in-2027/)"
+          }
+        ]
+      },
+      {
+        "title": "Africa AiPreneur Prize: codsiyadu waxay furan yihiin ilaa 22 Janaayo",
+        "slug": "africa-aipreneur-prize-codsiyadu-waxay-furan-yihiin-ilaa-22-janaayo",
+        "date": "2027-01-01",
+        "category": "Africa Tech",
+        "excerpt": "Cassava iyo AISCA waxay qaadanayaan codsiyada Africa AiPreneur Prize ilaa 22 Janaayo 2027, abaalmarinta koowaadna waa $200,000.",
+        "cover": "assets/newsroom-aipreneur-prize.jpg",
+        "coverAlt": "Sawir muujinaya koob dahab ah iyo iftiin AI ah",
+        "youtube": "https://www.youtube.com/watch?v=P1rPiSxYagM",
+        "seoTitle": "Africa AiPreneur Prize: codsiyadu waxay furan yihiin ilaa 22 Janaayo",
+        "seoDescription": "Cassava iyo AISCA waxay qaadanayaan codsiyada Africa AiPreneur Prize ilaa 22 Janaayo 2027.",
+        "published": true,
+        "featured": false,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Fursad: Cassava iyo AISCA waxay qaadanayaan codsiyada Africa AiPreneur Prize ilaa 22 Janaayo 2027. Sawirka daboolka: sawir asal ah oo Newsroom-kan loo sameeyay."
+          },
+          {
+            "type": "heading",
+            "text": "Abaalmarinta iyo finalka Kigali"
+          },
+          {
+            "type": "text",
+            "text": "Abaalmarinta koowaad waa $200,000, 10-ka kooxood ee finalka gaarayaana waxay mashaariicdooda soo bandhigi doonaan Kigali 22 Maarso."
+          },
+          {
+            "type": "heading",
+            "text": "Muuqaal"
+          },
+          {
+            "type": "text",
+            "text": "Muuqaalka TED ee hoose waa hadal uu jeediyay Hardy Pemhiwa, oo ah madaxa Cassava Technologies, kuna saabsan ganacsatada AI ee Afrika. Ma aha muuqaalka rasmiga ah ee Africa AiPreneur Prize, laakiin wuxuu la xiriiraa Cassava iyo hal-abuurka AI ee Afrika."
+          },
+          {
+            "type": "heading",
+            "text": "Xigasho"
+          },
+          {
+            "type": "text",
+            "text": "[Opportunity Desk, 18 Disembar 2026](https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/)"
+          }
+        ]
+      },
       {
         "title": "E-commerce in 2026: Record Holiday Sales, Big-Tech Profits and Africa's Online Surge",
         "slug": "e-commerce-in-2026-record-holiday-sales-big-tech-profits-and-africas-online-surge",
@@ -293,7 +697,7 @@
           },
           {
             "type": "text",
-            "text": "A Bloomberg video published on 27 November 2026 examined how AI is changing Black Friday. [Bloomberg \u2013 How AI Is Changing Black Friday](https://www.youtube.com/watch?v=Z5MD_d5ckoI)"
+            "text": "A Bloomberg video published on 27 November 2026 examined how AI is changing Black Friday. [Bloomberg – How AI Is Changing Black Friday](https://www.youtube.com/watch?v=Z5MD_d5ckoI)"
           },
           {
             "type": "heading",
@@ -329,7 +733,7 @@
           },
           {
             "type": "text",
-            "text": "- [ECDB Global eCommerce Outlook 2026](https://ecommercenews.pl/wp-content/uploads/2026/01/ECDB_Global-eCommerce-Outlook-2026.pdf)\n- [Amazon third-quarter 2026 results, 29 October 2026](https://finance.yahoo.com/markets/stocks/articles/amazon-com-announces-third-quarter-200100490.html)\n- [Shopify Q3 2026 financial results, 3 November 2026](https://www.shopify.com/news/shopify-q3-2026-financial-results)\n- [Alibaba September quarter 2026 results, 19 November 2026](https://www.tradingview.com/news/business_wire:aa25cb580dfad:0-alibaba-group-announces-september-quarter-2026-results-and-interim-results-for-the-six-months-ended-september-30-2026/)\n- [PDD Holdings Q3 2026 earnings call transcript, Benzinga, 19 November 2026](https://www.benzinga.com/content/63424800/pdd-holdings-q3-2026-earnings-call-transcript)\n- [Shein Q3 2026 earnings call transcript, Reuters via Investing.com, 25 November 2026](https://www.investing.com/news/transcripts/earnings-call-transcript-shein-q3-2026-profit-rises-as-europe-weighs-on-sales-93CH-5050483)\n- [Adobe holiday shopping report, December 2026](https://business.adobe.com/resources/holiday-shopping-report)\n- [Yahoo Finance on Adobe Cyber Monday, 1 December 2026](https://finance.yahoo.com/markets/article/cyber-monday-breaks-record-for-biggest-online-shopping-day-ever-adobe-says-155448703.html)\n- [Salesforce Cyber Week results 2026, 3 December 2026](https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/)\n- [Mastercard holiday retail 2026 spending pulse, 22 December 2026](https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html)\n- [Forbes Africa on South Africa e-commerce, 25 December 2026](https://www.forbesafrica.com/focus/upfront/2026/12/25/the-cart-to-growth-south-africas-e-commerce-market-picks-up-speed/)\n- [Daily Maverick on Takealot Group, 26 November 2026](https://www.dailymaverick.co.za/article/2026-11-26-naspers-trades-near-term-profit-for-food-delivery-dominance-and-changes-how-it-measures-earnings/)\n- [IOL on South African online shopping, 2 December 2026](https://iol.co.za/business/2026-12-02-where-south-africans-are-shopping-online-takealot-leads-but-rivals-are-catching-up/)\n- [Jumia third-quarter 2026 results, 18 November 2026](https://www.tradingview.com/news/acceswire:cca7bcbc9094b:0-jumia-reports-third-quarter-2026-results/)\n- [Bloomberg \u2013 How AI Is Changing Black Friday, 27 November 2026](https://www.youtube.com/watch?v=Z5MD_d5ckoI)\n- [CNBC Africa on Black November shoppers, 13 November 2026](https://www.youtube.com/watch?v=2-6loQpclE0)"
+            "text": "- [ECDB Global eCommerce Outlook 2026](https://ecommercenews.pl/wp-content/uploads/2026/01/ECDB_Global-eCommerce-Outlook-2026.pdf)\n- [Amazon third-quarter 2026 results, 29 October 2026](https://finance.yahoo.com/markets/stocks/articles/amazon-com-announces-third-quarter-200100490.html)\n- [Shopify Q3 2026 financial results, 3 November 2026](https://www.shopify.com/news/shopify-q3-2026-financial-results)\n- [Alibaba September quarter 2026 results, 19 November 2026](https://www.tradingview.com/news/business_wire:aa25cb580dfad:0-alibaba-group-announces-september-quarter-2026-results-and-interim-results-for-the-six-months-ended-september-30-2026/)\n- [PDD Holdings Q3 2026 earnings call transcript, Benzinga, 19 November 2026](https://www.benzinga.com/content/63424800/pdd-holdings-q3-2026-earnings-call-transcript)\n- [Shein Q3 2026 earnings call transcript, Reuters via Investing.com, 25 November 2026](https://www.investing.com/news/transcripts/earnings-call-transcript-shein-q3-2026-profit-rises-as-europe-weighs-on-sales-93CH-5050483)\n- [Adobe holiday shopping report, December 2026](https://business.adobe.com/resources/holiday-shopping-report)\n- [Yahoo Finance on Adobe Cyber Monday, 1 December 2026](https://finance.yahoo.com/markets/article/cyber-monday-breaks-record-for-biggest-online-shopping-day-ever-adobe-says-155448703.html)\n- [Salesforce Cyber Week results 2026, 3 December 2026](https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/)\n- [Mastercard holiday retail 2026 spending pulse, 22 December 2026](https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html)\n- [Forbes Africa on South Africa e-commerce, 25 December 2026](https://www.forbesafrica.com/focus/upfront/2026/12/25/the-cart-to-growth-south-africas-e-commerce-market-picks-up-speed/)\n- [Daily Maverick on Takealot Group, 26 November 2026](https://www.dailymaverick.co.za/article/2026-11-26-naspers-trades-near-term-profit-for-food-delivery-dominance-and-changes-how-it-measures-earnings/)\n- [IOL on South African online shopping, 2 December 2026](https://iol.co.za/business/2026-12-02-where-south-africans-are-shopping-online-takealot-leads-but-rivals-are-catching-up/)\n- [Jumia third-quarter 2026 results, 18 November 2026](https://www.tradingview.com/news/acceswire:cca7bcbc9094b:0-jumia-reports-third-quarter-2026-results/)\n- [Bloomberg – How AI Is Changing Black Friday, 27 November 2026](https://www.youtube.com/watch?v=Z5MD_d5ckoI)\n- [CNBC Africa on Black November shoppers, 13 November 2026](https://www.youtube.com/watch?v=2-6loQpclE0)"
           }
         ]
       },
@@ -377,7 +781,7 @@
           },
           {
             "type": "text",
-            "text": "The European Commission fined Google \u20ac890 million. Of that total, \u20ac460 million concerns how Google puts its own services, including shopping, ahead of others. [European Commission, 23 July 2026](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1670/IP_26_1670_EN.pdf) In mid-September 2026, Google began showing product search in Europe in a separate section for comparison sites. [Kelkoo, 5 October 2026](https://www.kelkoogroup.com/en/2026/10/googles-new-aggregator-unit-in-the-eu-what-merchants-need-to-know/)"
+            "text": "The European Commission fined Google €890 million. Of that total, €460 million concerns how Google puts its own services, including shopping, ahead of others. [European Commission, 23 July 2026](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1670/IP_26_1670_EN.pdf) In mid-September 2026, Google began showing product search in Europe in a separate section for comparison sites. [Kelkoo, 5 October 2026](https://www.kelkoogroup.com/en/2026/10/googles-new-aggregator-unit-in-the-eu-what-merchants-need-to-know/)"
           },
           {
             "type": "heading",
@@ -405,7 +809,7 @@
           },
           {
             "type": "text",
-            "text": "Bloomberg's 22 December 2026 video described AI shopping as widespread, while noting that customers still do not fully trust it at the point of payment. [Bloomberg \u2013 AI Shopping Goes Mainstream, With a Catch](https://www.youtube.com/watch?v=Nu0oegp7TSY) CNBC Television interviewed Klaviyo's leadership on Cyber Monday and shopping AI on 30 November 2026. [CNBC Television](https://www.youtube.com/watch?v=Fh84xFA7jVk)"
+            "text": "Bloomberg's 22 December 2026 video described AI shopping as widespread, while noting that customers still do not fully trust it at the point of payment. [Bloomberg – AI Shopping Goes Mainstream, With a Catch](https://www.youtube.com/watch?v=Nu0oegp7TSY) CNBC Television interviewed Klaviyo's leadership on Cyber Monday and shopping AI on 30 November 2026. [CNBC Television](https://www.youtube.com/watch?v=Fh84xFA7jVk)"
           },
           {
             "type": "heading",
@@ -413,7 +817,7 @@
           },
           {
             "type": "text",
-            "text": "- Dataintelo estimated 2025 price-comparison company revenue at $11.7 billion; SRI estimated $26.28 billion. Both are commercial estimates, not an agreed market size.\n- Idealo reported first-half 2026 revenue growth of 22%, and 36% outside Germany.\n- A court awarded PriceRunner $1.97 billion in damages and interest against Google; Google can appeal, and the sum has not been paid.\n- The European Commission fined Google \u20ac890 million, including \u20ac460 million tied to self-preferencing of services such as shopping.\n- An Accenture survey cited by Forbes found 32% of customers ready for AI to decide a purchase within set limits, and 9% ready for AI to drive the purchase entirely."
+            "text": "- Dataintelo estimated 2025 price-comparison company revenue at $11.7 billion; SRI estimated $26.28 billion. Both are commercial estimates, not an agreed market size.\n- Idealo reported first-half 2026 revenue growth of 22%, and 36% outside Germany.\n- A court awarded PriceRunner $1.97 billion in damages and interest against Google; Google can appeal, and the sum has not been paid.\n- The European Commission fined Google €890 million, including €460 million tied to self-preferencing of services such as shopping.\n- An Accenture survey cited by Forbes found 32% of customers ready for AI to decide a purchase within set limits, and 9% ready for AI to drive the purchase entirely."
           },
           {
             "type": "heading",
@@ -421,7 +825,7 @@
           },
           {
             "type": "text",
-            "text": "- [Dataintelo price comparison websites market, 3 December 2026](https://dataintelo.com/report/global-price-comparison-websites-market)\n- [SRI price comparison websites market, September 2026](https://www.strategicrevenueinsights.com/industry/price-comparison-websites-pcws-market)\n- [Idealo H1 2026 revenue growth, 16 September 2026](https://www.idealo.de/unternehmen/pressemitteilungen/idealo-reports-22-percent-revenue-growth-in-h1-2026)\n- [Idealo price comparison in ChatGPT, 18 March 2026](https://www.idealo.de/unternehmen/pressemitteilungen/idealo-brings-trusted-price-comparison-to-chatgpt)\n- [Klarna on the PriceRunner ruling, 1 July 2026](https://www.klarna.com/international/press/klarna-has-received-a-favorable-ruling-in-pricerunner-litigation-awarding-damages-of-1-97-billion/)\n- [European Commission Google fine, 23 July 2026](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1670/IP_26_1670_EN.pdf)\n- [Kelkoo on Google's EU aggregator unit, 5 October 2026](https://www.kelkoogroup.com/en/2026/10/googles-new-aggregator-unit-in-the-eu-what-merchants-need-to-know/)\n- [PriceCheck.co.za](https://www.pricecheck.co.za)\n- [Bloomberg on AI shopping and retail loyalty, 16 December 2026](https://www.bloomberg.com/news/articles/2026-12-16/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals)\n- [Forbes on AI agents and 2027 retail trends, 30 December 2026](https://www.forbes.com/sites/bernardmarr/2026/12/30/ai-agents-are-coming-for-your-shopping-cart-7-retail-trends-set-to-shake-up-2027/)\n- [TechCrunch on Instinct and Amazon, 21 December 2026](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/)\n- [Bloomberg \u2013 AI Shopping Goes Mainstream, With a Catch, 22 December 2026](https://www.youtube.com/watch?v=Nu0oegp7TSY)\n- [CNBC Television on Klaviyo, Cyber Monday and shopping AI, 30 November 2026](https://www.youtube.com/watch?v=Fh84xFA7jVk)"
+            "text": "- [Dataintelo price comparison websites market, 3 December 2026](https://dataintelo.com/report/global-price-comparison-websites-market)\n- [SRI price comparison websites market, September 2026](https://www.strategicrevenueinsights.com/industry/price-comparison-websites-pcws-market)\n- [Idealo H1 2026 revenue growth, 16 September 2026](https://www.idealo.de/unternehmen/pressemitteilungen/idealo-reports-22-percent-revenue-growth-in-h1-2026)\n- [Idealo price comparison in ChatGPT, 18 March 2026](https://www.idealo.de/unternehmen/pressemitteilungen/idealo-brings-trusted-price-comparison-to-chatgpt)\n- [Klarna on the PriceRunner ruling, 1 July 2026](https://www.klarna.com/international/press/klarna-has-received-a-favorable-ruling-in-pricerunner-litigation-awarding-damages-of-1-97-billion/)\n- [European Commission Google fine, 23 July 2026](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1670/IP_26_1670_EN.pdf)\n- [Kelkoo on Google's EU aggregator unit, 5 October 2026](https://www.kelkoogroup.com/en/2026/10/googles-new-aggregator-unit-in-the-eu-what-merchants-need-to-know/)\n- [PriceCheck.co.za](https://www.pricecheck.co.za)\n- [Bloomberg on AI shopping and retail loyalty, 16 December 2026](https://www.bloomberg.com/news/articles/2026-12-16/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals)\n- [Forbes on AI agents and 2027 retail trends, 30 December 2026](https://www.forbes.com/sites/bernardmarr/2026/12/30/ai-agents-are-coming-for-your-shopping-cart-7-retail-trends-set-to-shake-up-2027/)\n- [TechCrunch on Instinct and Amazon, 21 December 2026](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/)\n- [Bloomberg – AI Shopping Goes Mainstream, With a Catch, 22 December 2026](https://www.youtube.com/watch?v=Nu0oegp7TSY)\n- [CNBC Television on Klaviyo, Cyber Monday and shopping AI, 30 November 2026](https://www.youtube.com/watch?v=Fh84xFA7jVk)"
           }
         ]
       },
@@ -473,7 +877,7 @@
           },
           {
             "type": "text",
-            "text": "Publishers that depend on Google faced pressure. Future's affiliate revenue fell 18% on an organic basis and stood at \u00a361.5 million in its latest financial year. Forbes Vetted's Cyber Week commissions more than doubled the previous level, even though page views fell 17%. In the UK during Cyber Week, creator revenue rose 51% and search-and-comparison revenue rose 21%, while coupon sites fell 7.5%. [Hello Partner, 15 December 2026](https://hellopartner.com/fewer-clicks-more-sales-as-affiliate-revenue-and-traffic-drift-apart/)"
+            "text": "Publishers that depend on Google faced pressure. Future's affiliate revenue fell 18% on an organic basis and stood at £61.5 million in its latest financial year. Forbes Vetted's Cyber Week commissions more than doubled the previous level, even though page views fell 17%. In the UK during Cyber Week, creator revenue rose 51% and search-and-comparison revenue rose 21%, while coupon sites fell 7.5%. [Hello Partner, 15 December 2026](https://hellopartner.com/fewer-clicks-more-sales-as-affiliate-revenue-and-traffic-drift-apart/)"
           },
           {
             "type": "heading",
@@ -497,7 +901,7 @@
           },
           {
             "type": "text",
-            "text": "YouTube Creators published a 17 June 2026 video on earning commission by tagging products in YouTube videos through the YouTube Shopping affiliate programme. [YouTube Creators \u2013 YouTube Shopping Affiliate Program](https://www.youtube.com/watch?v=C0L-bPeCuXM) A later YouTube Creators video on 27 August 2026 said Amazon had joined the YouTube Shopping affiliate programme, and that eligible creators can tag Amazon products in their videos. [YouTube Creators](https://www.youtube.com/watch?v=bo9IbQB6LS8)"
+            "text": "YouTube Creators published a 17 June 2026 video on earning commission by tagging products in YouTube videos through the YouTube Shopping affiliate programme. [YouTube Creators – YouTube Shopping Affiliate Program](https://www.youtube.com/watch?v=C0L-bPeCuXM) A later YouTube Creators video on 27 August 2026 said Amazon had joined the YouTube Shopping affiliate programme, and that eligible creators can tag Amazon products in their videos. [YouTube Creators](https://www.youtube.com/watch?v=bo9IbQB6LS8)"
           },
           {
             "type": "heading",
@@ -505,7 +909,7 @@
           },
           {
             "type": "text",
-            "text": "- EMARKETER forecast that US affiliate spending in 2026 would exceed $14 billion, up 11.4%; no reliable global figure was available.\n- Adobe said affiliates and partners drove 25.1% of US retail online revenue on Cyber Monday.\n- Amazon was reported to have cut some publishers' commissions by up to 50%, and new Associates rules took effect on 14 April 2026.\n- Future's affiliate revenue fell 18% organically to \u00a361.5 million, while Forbes Vetted's Cyber Week commissions more than doubled even as page views fell 17%.\n- CreatorIQ reported creator affiliate-link sales of $145.6 million, up 302%; that is sales, not commission paid to creators, and direct payments to creators on the same platform fell 1%."
+            "text": "- EMARKETER forecast that US affiliate spending in 2026 would exceed $14 billion, up 11.4%; no reliable global figure was available.\n- Adobe said affiliates and partners drove 25.1% of US retail online revenue on Cyber Monday.\n- Amazon was reported to have cut some publishers' commissions by up to 50%, and new Associates rules took effect on 14 April 2026.\n- Future's affiliate revenue fell 18% organically to £61.5 million, while Forbes Vetted's Cyber Week commissions more than doubled even as page views fell 17%.\n- CreatorIQ reported creator affiliate-link sales of $145.6 million, up 302%; that is sales, not commission paid to creators, and direct payments to creators on the same platform fell 1%."
           },
           {
             "type": "heading",
@@ -513,7 +917,7 @@
           },
           {
             "type": "text",
-            "text": "- [EMARKETER affiliate marketing 2026 forecast, 22 September 2026](https://www.emarketer.com/content/affiliate-marketing-2026-forecast-report)\n- [Affiverse on Adobe Cyber Monday affiliate revenue, 2 December 2026](https://www.affiversemedia.com/adobe-cyber-monday-affiliate-revenue-2026/)\n- [EMARKETER on Amazon commission cuts, 19 May 2026](https://www.emarketer.com/content/amazon-cuts-affiliate-commissions-by-up-50--raising-pressure-on-publishers)\n- [Amazon Associates operating agreement](https://affiliate-program.amazon.com/help/operating/compare)\n- [Hello Partner on affiliate revenue and traffic, 15 December 2026](https://hellopartner.com/fewer-clicks-more-sales-as-affiliate-revenue-and-traffic-drift-apart/)\n- [Hello Partner on creator performance partnerships, 17 December 2026](https://hellopartner.com/the-big-affiliate-shift-is-the-creator-economy-moving-towards-performance-based-partnerships/)\n- [AdExchanger on Awin acquiring Upfluence, 30 November 2026](https://www.adexchanger.com/commerce/awin-acquires-upfluence-as-affiliate-marketing-converges-on-the-creator-economy/)\n- [YouTube Creators \u2013 YouTube Shopping Affiliate Program, 17 June 2026](https://www.youtube.com/watch?v=C0L-bPeCuXM)\n- [YouTube Creators on Amazon joining YouTube Shopping, 27 August 2026](https://www.youtube.com/watch?v=bo9IbQB6LS8)"
+            "text": "- [EMARKETER affiliate marketing 2026 forecast, 22 September 2026](https://www.emarketer.com/content/affiliate-marketing-2026-forecast-report)\n- [Affiverse on Adobe Cyber Monday affiliate revenue, 2 December 2026](https://www.affiversemedia.com/adobe-cyber-monday-affiliate-revenue-2026/)\n- [EMARKETER on Amazon commission cuts, 19 May 2026](https://www.emarketer.com/content/amazon-cuts-affiliate-commissions-by-up-50--raising-pressure-on-publishers)\n- [Amazon Associates operating agreement](https://affiliate-program.amazon.com/help/operating/compare)\n- [Hello Partner on affiliate revenue and traffic, 15 December 2026](https://hellopartner.com/fewer-clicks-more-sales-as-affiliate-revenue-and-traffic-drift-apart/)\n- [Hello Partner on creator performance partnerships, 17 December 2026](https://hellopartner.com/the-big-affiliate-shift-is-the-creator-economy-moving-towards-performance-based-partnerships/)\n- [AdExchanger on Awin acquiring Upfluence, 30 November 2026](https://www.adexchanger.com/commerce/awin-acquires-upfluence-as-affiliate-marketing-converges-on-the-creator-economy/)\n- [YouTube Creators – YouTube Shopping Affiliate Program, 17 June 2026](https://www.youtube.com/watch?v=C0L-bPeCuXM)\n- [YouTube Creators on Amazon joining YouTube Shopping, 27 August 2026](https://www.youtube.com/watch?v=bo9IbQB6LS8)"
           }
         ]
       }
