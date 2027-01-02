@@ -230,6 +230,470 @@
     "empty": "No stories yet — check back soon.",
     "posts": [
       {
+        "title": "AI Companies Take 80% of Record US Startup Funding in 2026",
+        "slug": "ai-companies-take-80-percent-of-record-us-startup-funding-in-2026",
+        "date": "2027-01-02",
+        "category": "AI",
+        "excerpt": "US startups raised a record $618.5 billion in 2026, and four out of every five dollars went to AI companies, according to early PitchBook estimates.",
+        "cover": "assets/newsroom-us-ai-startup-funding.jpg",
+        "coverAlt": "Illustration of glowing capital streams flowing into a neural network core",
+        "youtube": "https://www.youtube.com/watch?v=0Np7PDDBBvU",
+        "seoTitle": "AI Companies Take 80% of Record US Startup Funding in 2026",
+        "seoDescription": "US startups raised a record $618.5 billion in 2026, and four out of every five dollars went to AI companies, according to early PitchBook estimates.",
+        "published": true,
+        "featured": true,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "US startups raised a record $618.5 billion in 2026, according to early estimates from PitchBook, with 80% of that funding going to AI companies. The 2025 total was $321.8 billion. Cover image: original abstract illustration generated for this Newsroom."
+          },
+          {
+            "type": "text",
+            "text": "AI's share fell to 63% in the fourth quarter. PitchBook's figures are preliminary, and its full report is due next week."
+          },
+          {
+            "type": "heading",
+            "text": "Video"
+          },
+          {
+            "type": "text",
+            "text": "The CNBC-TV18 video below discusses AI funding, valuations and safety concerns in 2026. It is related coverage rather than a report on this exact announcement."
+          },
+          {
+            "type": "heading",
+            "text": "Source"
+          },
+          {
+            "type": "text",
+            "text": "[The Next Web](https://thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook)"
+          }
+        ]
+      },
+      {
+        "title": "River AI Releases Open-Weight River-1-Base With 2.66 Trillion Parameters",
+        "slug": "river-ai-releases-open-weight-river-1-base-with-2-66-trillion-parameters",
+        "date": "2027-01-02",
+        "category": "AI",
+        "excerpt": "River AI has made River-1-Base available on Hugging Face, saying that a four-person team trained the open-weight language model from scratch.",
+        "cover": "assets/newsroom-river-1-base.jpg",
+        "coverAlt": "Illustration of a luminous river of light flowing through an open neural lattice",
+        "youtube": "https://www.youtube.com/watch?v=78uR65ljtUU",
+        "seoTitle": "River AI Releases Open-Weight River-1-Base With 2.66 Trillion Parameters",
+        "seoDescription": "River AI has made River-1-Base available on Hugging Face, saying that a four-person team trained the open-weight language model from scratch.",
+        "published": true,
+        "featured": false,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "River AI has released the weights of River-1-Base, an open-weight language model, on Hugging Face. The model has 2.66 trillion parameters, of which 52.8 billion are active at a time, and supports a context window of one million tokens. Cover image: original abstract illustration generated for this Newsroom."
+          },
+          {
+            "type": "text",
+            "text": "According to River AI, four people trained the model from scratch. The company is now carrying out further post-training on River-1-Base."
+          },
+          {
+            "type": "heading",
+            "text": "Video"
+          },
+          {
+            "type": "text",
+            "text": "The Y Combinator video below is related coverage rather than a report on this exact announcement."
+          },
+          {
+            "type": "heading",
+            "text": "Source"
+          },
+          {
+            "type": "text",
+            "text": "[The Decoder](https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/)"
+          }
+        ]
+      },
+      {
+        "title": "Anthropic Admits It Unintentionally Sent Claude User Data to Sift",
+        "slug": "anthropic-admits-it-unintentionally-sent-claude-user-data-to-sift",
+        "date": "2027-01-02",
+        "category": "AI",
+        "excerpt": "Anthropic says Claude apps sent chat titles and possibly some mobile location data to its fraud prevention vendor, affecting users on all plans.",
+        "cover": "assets/newsroom-claude-sift-data.jpg",
+        "coverAlt": "Illustration of chat cards drifting from a laptop into a sieve beside a location pin",
+        "youtube": "https://www.youtube.com/watch?v=j19pmgeHP0E",
+        "seoTitle": "Anthropic Admits It Unintentionally Sent Claude User Data to Sift",
+        "seoDescription": "Anthropic says Claude apps sent chat titles and possibly some mobile location data to its fraud prevention vendor, affecting users on all plans.",
+        "published": true,
+        "featured": false,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Anthropic admitted on 1 January that it unintentionally sent titles of Claude chats, projects and artifacts to Sift, a third-party platform it uses to prevent fraud. The sharing affected users on all plans from June 2024 to December 2026. Anthropic noted that chat titles can sometimes quote users' prompts word for word. Cover image: original abstract illustration generated for this Newsroom."
+          },
+          {
+            "type": "text",
+            "text": "Claude's mobile app may also have shared location information with Sift if users had granted location access. Anthropic says it is working with Sift to delete all of this information."
+          },
+          {
+            "type": "heading",
+            "text": "Source"
+          },
+          {
+            "type": "text",
+            "text": "[The Verge](https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift)"
+          }
+        ]
+      },
+      {
+        "title": "OpenAI Disables Desktop Feature That Uploaded Code Despite Opt-Outs",
+        "slug": "openai-disables-desktop-feature-that-uploaded-code-despite-opt-outs",
+        "date": "2027-01-02",
+        "category": "AI",
+        "excerpt": "OpenAI has confirmed and disabled a ChatGPT and Codex desktop bug that sent local code and project files to its servers even when users had turned off training and analytics.",
+        "cover": "assets/newsroom-openai-desktop-code.jpg",
+        "coverAlt": "Illustration of code streams leaving a laptop despite a closed padlock",
+        "youtube": "https://www.youtube.com/watch?v=HFM3se4lNiw",
+        "seoTitle": "OpenAI Disables Desktop Feature That Uploaded Code Despite Opt-Outs",
+        "seoDescription": "OpenAI has confirmed and disabled a ChatGPT and Codex desktop bug that sent local code and project files to its servers even when users had turned off training and analytics.",
+        "published": true,
+        "featured": false,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "OpenAI has confirmed a bug in the ChatGPT and Codex desktop app that sent code changes and new project files from Git repositories to OpenAI's servers. This continued even when users had disabled model training and analytics, and the uploaded files could include credentials. Cover image: original abstract illustration generated for this Newsroom."
+          },
+          {
+            "type": "text",
+            "text": "OpenAI says the bug was introduced in June. The company has disabled the feature."
+          },
+          {
+            "type": "heading",
+            "text": "Video"
+          },
+          {
+            "type": "text",
+            "text": "The OpenAI video below introduces the Codex app. It is related coverage rather than a report on this exact announcement."
+          },
+          {
+            "type": "heading",
+            "text": "Source"
+          },
+          {
+            "type": "text",
+            "text": "[The Decoder](https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/)"
+          }
+        ]
+      },
+      {
+        "title": "New AI Safety and Automated Decision Laws Take Effect Across US States",
+        "slug": "new-ai-safety-and-automated-decision-laws-take-effect-across-us-states",
+        "date": "2027-01-02",
+        "category": "AI",
+        "excerpt": "US state laws that took effect on 1 January require major AI developers to publish safety plans in New York and give Colorado consumers the right to request human review.",
+        "cover": "assets/newsroom-us-state-ai-laws.jpg",
+        "coverAlt": "Illustration of a United States map with a shield, gavel and human review",
+        "youtube": "https://www.youtube.com/watch?v=ZDTs-ep--rs",
+        "seoTitle": "New AI Safety and Automated Decision Laws Take Effect Across US States",
+        "seoDescription": "US state laws that took effect on 1 January require major AI developers to publish safety plans in New York and give Colorado consumers the right to request human review.",
+        "published": true,
+        "featured": false,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "A series of new technology laws took effect in several US states on 1 January. In New York, the RAISE Act requires developers of frontier AI models to develop and publish safety frameworks and transparency rules for reporting major safety incidents. Cover image: original abstract illustration generated for this Newsroom."
+          },
+          {
+            "type": "text",
+            "text": "In Colorado, people negatively affected by a consequential decision influenced by automated technology using personal data can now request meaningful human review and reconsideration."
+          },
+          {
+            "type": "heading",
+            "text": "Video"
+          },
+          {
+            "type": "text",
+            "text": "The CBS New York video below is related coverage of the same event and focuses on New York's new 2027 laws, rather than a report on this exact announcement covering every state."
+          },
+          {
+            "type": "heading",
+            "text": "Source"
+          },
+          {
+            "type": "text",
+            "text": "[The Verge](https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027)"
+          }
+        ]
+      },
+      {
+        "title": "European Commission Plans Copyright Changes to Strengthen Creators' Position Against AI Firms",
+        "slug": "european-commission-plans-copyright-changes-to-strengthen-creators-position-against-ai-firms",
+        "date": "2027-01-02",
+        "category": "AI",
+        "excerpt": "The European Commission intends to propose copyright reforms aimed at helping publishers, musicians and other creators secure better deals from AI companies.",
+        "cover": "assets/newsroom-eu-ai-copyright.jpg",
+        "coverAlt": "Illustration of books and music facing a neural network across a balance scale",
+        "youtube": "https://www.youtube.com/watch?v=hKOQTRkS4A0",
+        "seoTitle": "European Commission Plans Copyright Changes to Strengthen Creators' Position Against AI Firms",
+        "seoDescription": "The European Commission intends to propose copyright reforms aimed at helping publishers, musicians and other creators secure better deals from AI companies.",
+        "published": true,
+        "featured": false,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "The European Commission wants to change EU copyright law so that publishers, musicians and other creators can obtain better deals from AI companies, the Financial Times reported. Cover image: original abstract illustration generated for this Newsroom."
+          },
+          {
+            "type": "text",
+            "text": "A proposal is expected between April and June 2027, although that timing may change. The Commission has not yet published a draft."
+          },
+          {
+            "type": "heading",
+            "text": "Video"
+          },
+          {
+            "type": "text",
+            "text": "The European Parliamentary Research Service video below discusses AI and copyright. It is related coverage rather than a report on this exact announcement."
+          },
+          {
+            "type": "heading",
+            "text": "Source"
+          },
+          {
+            "type": "text",
+            "text": "[The Next Web](https://thenextweb.com/news/eu-copyright-law-ai-companies-pay-creators)"
+          }
+        ]
+      },
+      {
+        "title": "Nigeria's Central Bank Extends Payment Data Localisation Deadline to September 2027",
+        "slug": "nigerias-central-bank-extends-payment-data-localisation-deadline-to-september-2027",
+        "date": "2027-01-02",
+        "category": "Africa Tech",
+        "excerpt": "The Central Bank of Nigeria has given banks and payment service providers until 30 September 2027 to comply with its requirement to store and manage payment transaction data locally.",
+        "cover": "assets/newsroom-cbn-data-localisation.jpg",
+        "coverAlt": "Illustration of payment data circulating inside an outline of Nigeria around local servers",
+        "youtube": "https://www.youtube.com/watch?v=IXuOQjYrKzs",
+        "seoTitle": "Nigeria's Central Bank Extends Payment Data Localisation Deadline to September 2027",
+        "seoDescription": "The Central Bank of Nigeria has given banks and payment service providers until 30 September 2027 to comply with its requirement to store and manage payment transaction data locally.",
+        "published": true,
+        "featured": false,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "The Central Bank of Nigeria has extended by nine months the deadline for banks and payment service providers to store and manage payment transaction data within Nigeria. The compliance date has moved from 1 January to 30 September 2027, subject to conditions set by the central bank. Cover image: original abstract illustration generated for this Newsroom."
+          },
+          {
+            "type": "text",
+            "text": "The underlying requirement is unchanged: payment transaction data generated in Nigeria must still be stored and managed in the country. The central bank will begin verifying compliance and imposing sanctions from 1 October 2027."
+          },
+          {
+            "type": "heading",
+            "text": "Source"
+          },
+          {
+            "type": "text",
+            "text": "[TechCabal](https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027/)"
+          }
+        ]
+      },
+      {
+        "title": "African Development Bank Announces $6.14 Million for Youth-Owned Climate Businesses",
+        "slug": "african-development-bank-announces-6-14-million-for-youth-owned-climate-businesses",
+        "date": "2027-01-02",
+        "category": "Africa Tech",
+        "excerpt": "A new phase of the African Development Bank's YouthADAPT programme aims to support 100 youth-owned African businesses working on climate adaptation.",
+        "cover": "assets/newsroom-afdb-youthadapt.jpg",
+        "coverAlt": "Illustration of young farmers working under a climate dome with solar irrigation",
+        "youtube": "https://www.youtube.com/watch?v=pZsdRXwcKEQ",
+        "seoTitle": "African Development Bank Announces $6.14 Million for Youth-Owned Climate Businesses",
+        "seoDescription": "A new phase of the African Development Bank's YouthADAPT programme aims to support 100 youth-owned African businesses working on climate adaptation.",
+        "published": true,
+        "featured": false,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "The African Development Bank Group announced on 1 January that it had approved $6.14 million for a new phase of YouthADAPT. The programme aims to reach 100 youth-owned businesses developing solutions to help communities and industries adapt to climate change. Cover image: original abstract illustration generated for this Newsroom."
+          },
+          {
+            "type": "text",
+            "text": "The new phase will work through ten African fund managers and is expected to run from January 2027 to April 2030."
+          },
+          {
+            "type": "heading",
+            "text": "Video"
+          },
+          {
+            "type": "text",
+            "text": "The AfDBGroup video below discusses YouthADAPT and African youth innovation. It is related coverage rather than a report on this exact announcement."
+          },
+          {
+            "type": "heading",
+            "text": "Source"
+          },
+          {
+            "type": "text",
+            "text": "[Tech In Africa](https://www.techinafrica.com/afdb-announces-6-14-million-initiative-for-youth-led-climate-businesses/)"
+          }
+        ]
+      },
+      {
+        "title": "Airtel Delays Completion of $150 Million Kenyan Data Centre to July 2027",
+        "slug": "airtel-delays-completion-of-150-million-kenyan-data-centre-to-july-2027",
+        "date": "2027-01-02",
+        "category": "Africa Tech",
+        "excerpt": "Airtel's Nxtra data centre in Tatu City, Kenya, is now expected to be completed in July 2027, later than its original first-quarter target.",
+        "cover": "assets/newsroom-airtel-kenya-datacentre.jpg",
+        "coverAlt": "Illustration of a data centre campus under construction with cranes and server halls",
+        "youtube": "https://www.youtube.com/watch?v=exapJwteYPU",
+        "seoTitle": "Airtel Delays Completion of $150 Million Kenyan Data Centre to July 2027",
+        "seoDescription": "Airtel's Nxtra data centre in Tatu City, Kenya, is now expected to be completed in July 2027, later than its original first-quarter target.",
+        "published": true,
+        "featured": false,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Airtel now expects its Nxtra data centre in Tatu City, Kenya, to be completed in July 2027. The original target was the first quarter of 2027. Cover image: original abstract illustration generated for this Newsroom."
+          },
+          {
+            "type": "text",
+            "text": "The $150 million project is designed with 44 megawatts of power capacity to host artificial intelligence workloads and other data-intensive services."
+          },
+          {
+            "type": "heading",
+            "text": "Video"
+          },
+          {
+            "type": "text",
+            "text": "The KBC Business video below discusses Airtel Kenya constructing a data centre at Tatu City. It is related coverage rather than a report on this exact announcement."
+          },
+          {
+            "type": "heading",
+            "text": "Source"
+          },
+          {
+            "type": "text",
+            "text": "[TechTrends](https://techtrendske.co.ke/2027/01/01/airtel-nxtra-data-centre-kenya/)"
+          }
+        ]
+      },
+      {
+        "title": "Most Kenyan Firms Use AI, but Few Have Made It Central to Their Business",
+        "slug": "most-kenyan-firms-use-ai-but-few-have-made-it-central-to-their-business",
+        "date": "2027-01-02",
+        "category": "Africa Tech",
+        "excerpt": "A Central Bank of Kenya survey found that 56.5% of firms use AI, while only about 6.4% have embedded it across most functions or placed it at the core of their products.",
+        "cover": "assets/newsroom-kenya-ai-adoption.jpg",
+        "coverAlt": "Illustration of many dim businesses with only a few brightly lit AI cores",
+        "youtube": "https://www.youtube.com/watch?v=AevGhaL6ds4",
+        "seoTitle": "Most Kenyan Firms Use AI, but Few Have Made It Central to Their Business",
+        "seoDescription": "A Central Bank of Kenya survey found that 56.5% of firms use AI, while only about 6.4% have embedded it across most functions or placed it at the core of their products.",
+        "published": true,
+        "featured": false,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "More than half of Kenyan businesses use artificial intelligence, according to the Central Bank of Kenya's latest survey of the heads of 600 private-sector firms. The bank found that 56.5% use AI, mostly at an early or experimental stage. Cover image: original abstract illustration generated for this Newsroom."
+          },
+          {
+            "type": "text",
+            "text": "Only about 6.4% said AI is embedded in most of their business functions or is at the core of their products. Skills gaps and high costs are among the main barriers identified by the central bank."
+          },
+          {
+            "type": "heading",
+            "text": "Video"
+          },
+          {
+            "type": "text",
+            "text": "The Citizen TV Kenya video below discusses AI adoption in Kenya. It is related coverage rather than a report on this exact announcement."
+          },
+          {
+            "type": "heading",
+            "text": "Source"
+          },
+          {
+            "type": "text",
+            "text": "[Silicon Africa](https://siliconafrica.org/cbk-ceo-survey-ai-adoption-kenya/)"
+          }
+        ]
+      },
+      {
+        "title": "Ghana Expects Commercial 5G Service to Begin in January",
+        "slug": "ghana-expects-commercial-5g-service-to-begin-in-january",
+        "date": "2027-01-02",
+        "category": "Africa Tech",
+        "excerpt": "Ghana's communications minister says commercial 5G should start sometime in January, with the government aiming to cover 70% of the population by March.",
+        "cover": "assets/newsroom-ghana-5g-rollout.jpg",
+        "coverAlt": "Illustration of Ghana outlined in light with telecom towers and mobile signals",
+        "youtube": "https://www.youtube.com/watch?v=0X1IOKlaSb8",
+        "seoTitle": "Ghana Expects Commercial 5G Service to Begin in January",
+        "seoDescription": "Ghana's communications minister says commercial 5G should start sometime in January, with the government aiming to cover 70% of the population by March.",
+        "published": true,
+        "featured": false,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Ghana's Communications Minister Samuel Nartey George said on 1 January that commercial 5G service should begin sometime in January. A one-month live test across mobile networks, which began in December, is still under way. Cover image: original abstract illustration generated for this Newsroom."
+          },
+          {
+            "type": "text",
+            "text": "The government wants 5G to reach 70% of the population by March. As of 1 January, no exact launch date or 5G pricing plans had been announced."
+          },
+          {
+            "type": "heading",
+            "text": "Video"
+          },
+          {
+            "type": "text",
+            "text": "The JoyNews video below discusses Ghana's 5G live test. It is related coverage rather than a report on this exact announcement."
+          },
+          {
+            "type": "heading",
+            "text": "Source"
+          },
+          {
+            "type": "text",
+            "text": "[Silicon Africa](https://siliconafrica.org/ghana-5g-commercial-rollout-january/)"
+          }
+        ]
+      },
+      {
+        "title": "Tony Elumelu Foundation Opens Applications for 2027 Grants of $5,000",
+        "slug": "tony-elumelu-foundation-opens-applications-for-2027-grants-of-5000",
+        "date": "2027-01-02",
+        "category": "Africa Tech",
+        "excerpt": "African entrepreneurs can apply until 1 March for the Tony Elumelu Foundation's 2027 programme, which offers successful participants $5,000 in non-refundable seed capital.",
+        "cover": "assets/newsroom-tef-2027-grants.jpg",
+        "coverAlt": "Illustration of a glowing application portal and a seed sprouting into a flowering plant",
+        "youtube": "https://www.youtube.com/watch?v=bx27Erh7tiQ",
+        "seoTitle": "Tony Elumelu Foundation Opens Applications for 2027 Grants of $5,000",
+        "seoDescription": "African entrepreneurs can apply until 1 March for the Tony Elumelu Foundation's 2027 programme, which offers successful participants $5,000 in non-refundable seed capital.",
+        "published": true,
+        "featured": false,
+        "blocks": [
+          {
+            "type": "text",
+            "text": "The Tony Elumelu Foundation opened applications for its 2027 Entrepreneurship Programme on 1 January. African entrepreneurs can compete for $5,000 in non-refundable seed capital and take part in business development activities. Cover image: original abstract illustration generated for this Newsroom."
+          },
+          {
+            "type": "text",
+            "text": "Applications are free and are submitted through TEFConnect. The deadline is 1 March."
+          },
+          {
+            "type": "heading",
+            "text": "Video"
+          },
+          {
+            "type": "text",
+            "text": "The Tony Elumelu Foundation video below is about an earlier programme year. It is related coverage rather than a report on this exact announcement."
+          },
+          {
+            "type": "heading",
+            "text": "Source"
+          },
+          {
+            "type": "text",
+            "text": "[Tech In Africa](https://www.techinafrica.com/tony-elumelu-foundation-opens-2027-applications-for-5000-business-grants/)"
+          }
+        ]
+      },
+      {
         "title": "SpaceXSI Opens a Grok 5 Beta",
         "slug": "spacexsi-opens-grok-5-beta",
         "date": "2027-01-01",
